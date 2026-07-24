@@ -1,0 +1,129 @@
+{
+  "recalls": {
+    "title": "Lembretes",
+    "callList": "Lista de Chamadas",
+    "noRecallsThisMonth": "Não há lembretes pendentes este mês",
+    "filters": {
+      "month": "Mes",
+      "reason": "Motivo",
+      "professional": "Profissional",
+      "status": "Estado",
+      "priority": "Prioridade",
+      "overdue": "Mostrar os Atrasos",
+      "any": "Todos",
+      "thisMonth": "Mês actual"
+    },
+    "counters": {
+      "due_this_week": "Vencem esta semana",
+      "due_this_month": "Vencem este mês",
+      "overdue": "Atrasados",
+      "scheduled_this_month": "Agendados este mês",
+      "completed_this_month": "Completado este mês",
+      "conversion_rate": "Conversão"
+    },
+    "setRecall": "Programar Recordar",
+    "setRecallShort": "Lembrete",
+    "history": "Histórico de Recordações",
+    "viewAll": "Ver todos",
+    "pillNext": "Próximo lembrete: {month} · {reason}",
+    "pillNone": "Sem chamada de atenção ative",
+    "reasons": {
+      "hygiene": "Higiene",
+      "checkup": "Revisão",
+      "ortho_review": "Revisão ortodoncia",
+      "implant_review": "Revisão implante",
+      "post_op": "Pós-operatório",
+      "treatment_followup": "Acompanhamento do tratamento",
+      "other": "Outro"
+    },
+    "priority": {
+      "low": "Baixa",
+      "normal": "Normal",
+      "high": "Alta"
+    },
+    "status": {
+      "pending": "Pendente",
+      "contacted_no_answer": "Não responde",
+      "contacted_scheduled": "Citado",
+      "contacted_declined": "Rejeita",
+      "done": "Completação",
+      "cancelled": "Cancelado",
+      "needs_review": "Reverr"
+    },
+    "actions": {
+      "call": "Chamar",
+      "logAttempt": "Registrar tentativa",
+      "noAnswer": "Não responde",
+      "book": "Agendar consulta",
+      "snooze": "Pospor",
+      "cancel": "Cancelar",
+      "markDone": "Marcar como feito",
+      "exportCsv": "Exportar o CSV",
+      "save": "Salvar"
+    },
+    "closeoutPrompt": {
+      "title": "Programar uma chamada de atenção?",
+      "subtitle": "O paciente acaba de finalizar a consulta — quando deveríamos chamá-lo?",
+      "skip": "Agora não"
+    },
+    "modal": {
+      "title": "Programar Recordar",
+      "subtitle": "Marca o paciente para uma chamada futura",
+      "patient": "Paciente",
+      "reason": "Motivo",
+      "when": "Quando",
+      "month": "Mes objetivo",
+      "targetMonth": "Mes objetivo",
+      "preciseDate": "Escolher o Dia Especial",
+      "priority": "Prioridade",
+      "assigned": "Profissional atribuído",
+      "note": "Nota interna",
+      "notePlaceholder": "Detalhe opcional (p. ex. 'Revisar empaste 47')",
+      "optional": "opcional",
+      "duplicateGuard": "Já existe um lembrete pendente para este paciente com este motivo. Será atualizado."
+    },
+    "doNotContact": {
+      "cannotSchedule": "Este paciente está marcado como “Não entrar em contato”. Não é possível programar as chamadas de atenção. Muda a preferência nos seus dados demográficos se quiser reactivar o contato."
+    },
+    "activeRecallHint": "Lembrete ativo · Clique para gerenciar",
+    "logAttempt": {
+      "channel": "Canal",
+      "outcome": "Resultado",
+      "note": "Nota",
+      "submit": "Registrar tentativa"
+    },
+    "channel": {
+      "phone": "Telefone",
+      "whatsapp": "WhatsApp",
+      "sms": "SMS",
+      "email": "Email"
+    },
+    "outcome": {
+      "no_answer": "Não responde",
+      "voicemail": "Caixa de voz",
+      "scheduled": "Consulta agendada",
+      "declined": "Rejeita",
+      "wrong_number": "Número inválido"
+    },
+    "snoozePrompt": "Adiar quantos meses?",
+    "settings": {
+      "title": "Lembretes",
+      "description": "Intervalos por motivo e mapeamento de tratamentos",
+      "intervals": "Intervalos por omissão (meses)",
+      "categoryMap": "Tratamento → motivo",
+      "categoryKeyPlaceholder": "chave de categoria do catálogo",
+      "autoSuggest": "Sugerir uma chamada de atenção ao completar um tratamento",
+      "autoLink": "Vincular consulta o lembrete existente ao agendar",
+      "saved": "Configuração Salva"
+    },
+    "dashboard": {
+      "title": "Lembretes"
+    },
+    "suggestion": {
+      "title": "Lembrete sugerido",
+      "body": "Após este tratamento, sugerimos um lembrete em {month} ({reason}).",
+      "create": "Criar uma Chamada",
+      "dismiss": "Descartar"
+    }
+  }
+}

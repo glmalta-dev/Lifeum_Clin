@@ -1,0 +1,287 @@
+{
+  "payments": {
+    "nav": {
+      "payments": "Cobranças",
+      "reports": "Relatório de pagamentos"
+    },
+    "balance": {
+      "debt": "Deve",
+      "credit": "A Conta",
+      "paid": "Total cobrado"
+    },
+    "list": {
+      "title": "Cobranças",
+      "subtitle": "Pagamentos do paciente, adiantamentos sobre orçamento e em conta.",
+      "empty": "Sem cobranças registradas.",
+      "new": "Nova cobrança",
+      "searchPlaceholder": "Paciente ou Referência",
+      "filterDateFrom": "Desde",
+      "filterDateTo": "Até",
+      "filterMethod": "Método",
+      "filterPatient": "Paciente",
+      "filter": {
+        "method": "Método",
+        "hasRefunds": "Com reembolsos",
+        "hasUnallocated": "Sem atribuir",
+        "patient": "Paciente",
+        "withDebt": "Com dívida",
+        "paymentStatus": "Status da cobrança"
+      },
+      "sort": {
+        "paymentDate": "Data",
+        "amount": "Valor"
+      },
+      "budgetStatus": {
+        "paid": "Cobrado",
+        "partial": "Parcial",
+        "unpaid": "Sem cobrança"
+      },
+      "row": {
+        "debtTooltip": "Saldo pendente do paciente",
+        "creditTooltip": "Saido a favor do paciente",
+        "allocationsLabel": "Designação",
+        "refundedLabel": "Devuelto",
+        "noPatient": "Sem paciente"
+      },
+      "columnDate": "Data",
+      "columnPatient": "Paciente",
+      "columnAmount": "Valor",
+      "columnMethod": "Método",
+      "columnAllocations": "Designação",
+      "columnNet": "Neto",
+      "columnActions": "Ações"
+    },
+    "detail": {
+      "title": "Cobrança {reference}",
+      "amount": "Valor",
+      "method": "Método",
+      "date": "Data",
+      "recordedBy": "Registrado por",
+      "allocations": "Atribuição",
+      "refunds": "Devoluções",
+      "refund": "Devolver",
+      "refundedTotal": "Devuelto",
+      "netAmount": "Neto",
+      "reference": "Referência",
+      "notes": "Notas"
+    },
+    "new": {
+      "title": "Registrar a cobrança",
+      "patient": "Paciente",
+      "patientPlaceholder": "Procurar paciente...",
+      "unknownPatient": "Paciente desconhecido",
+      "amount": "Valor",
+      "suggestedHint": "Brinco de cobrança: {amount}",
+      "useSuggested": "usar este valor",
+      "method": "Método",
+      "moreMethods": "Mais Opções",
+      "date": "Data",
+      "today": "Hoje",
+      "advanced": "Opções Avançadas",
+      "reference": "Referência",
+      "referencePlaceholder": "Não autorização de cartão, identificador transferência...",
+      "notes": "Notas",
+      "allocations": "Distribuição",
+      "allocationsHint": "Divide a cobrança entre orçamentos ou deixe-o em conta do paciente.",
+      "addAllocation": "Adicionar uma atribuição",
+      "allocationToBudget": "A Orçamento",
+      "allocationOnAccount": "A Conta",
+      "sumLabel": "Suma:",
+      "sumMismatch": "não coincide com o valor",
+      "submit": "Registrar",
+      "submitWithAmount": "Cobrar {amount}",
+      "cancel": "Cancelar",
+      "errPatient": "Selecione um paciente",
+      "errAmount": "Informe um valor superior a 0",
+      "errSum": "A soma das dotações deve corresponder ao valor",
+      "errUnknown": "Não foi possível registrar a cobrança. Tente novamente."
+    },
+    "methods": {
+      "cash": "Efectivo",
+      "card": "Cartão",
+      "bank_transfer": "Transferência",
+      "direct_debit": "Domiciliação",
+      "insurance": "Seguro",
+      "other": "Outro"
+    },
+    "refund": {
+      "title": "Devolver a cobrança",
+      "amount": "Valor",
+      "method": "Método",
+      "reason": "Motivo",
+      "note": "Detalhes",
+      "submit": "Devolver",
+      "reasonCodes": {
+        "duplicate": "Pagamento duplicado",
+        "overpaid": "Pagamento excedente",
+        "treatment_cancelled": "Tratamento cancelado",
+        "dispute": "Disputa",
+        "other": "Outro"
+      }
+    },
+    "ledger": {
+      "title": "Estado de conta",
+      "totalPaid": "Total cobrado",
+      "totalEarned": "Tratamento executado",
+      "patientCredit": "Saido a favor do paciente",
+      "clinicReceivable": "Recusa de cobrança",
+      "onAccount": "A Conta",
+      "empty": "Sem jogadas."
+    },
+    "budgetCard": {
+      "title": "Cobranças do orçamento",
+      "budgetTotal": "Presuposta",
+      "collected": "Cobrado",
+      "pending": "Pendente",
+      "collect": "Cobrar",
+      "empty": "Sem cobranças imputadas a este orçamento.",
+      "collectedLabel": "Cobrado",
+      "pendingLabel": "Pendente",
+      "outOfTotal": "{total} no total",
+      "settled": "Cobrado completo",
+      "history": "Histórico de cobranças",
+      "payment": "Cobrança",
+      "emptyDetailed": "Ainda não há cobranças. Carregue em \"Cobrar\" para registrar o primeiro."
+    },
+    "budgetCollect": {
+      "title": "Cobrar Orçamento",
+      "amountLabel": "Valor a cobrar",
+      "methodLabel": "Método de pagamento",
+      "dateLabel": "Data de cobrança",
+      "today": "Hoje",
+      "quickFull": "Completo",
+      "optionalDetails": "Adicionar uma referência ou notas (opcional)",
+      "referenceLabel": "Referência",
+      "referencePlaceholder": "Ej. número de operação TPV",
+      "notesLabel": "Notas internas",
+      "submit": "Cobrar",
+      "cancel": "Cancelar",
+      "success": "Cobrança registrada",
+      "errorGeneric": "Não foi possível registrar a cobrança",
+      "noteAppliedToBudget": "São imputados ao orçamento.",
+      "notePendingAfter": "Ficar pendente",
+      "noteFullySettled": "O orçamento total é cobrado. É saldado.",
+      "noteToBudget": "São imputados ao orçamento e",
+      "noteExcessToOnAccount": "Restam a conta do paciente.",
+      "noteBudgetSettled": "O orçamento já está cobrado.",
+      "noteToOnAccount": "O paciente deve ser inserido."
+    },
+    "pendingCharges": {
+      "title": "Brinquedo de cobrar",
+      "count": "{n} sessões",
+      "more": "+ {n} mais",
+      "collect": "Cobrar {amount}",
+      "unnamedSession": "Sessão sem legenda"
+    },
+    "patientPanel": {
+      "title": "Estado de conta",
+      "kpis": {
+        "totalPaid": "Total pago",
+        "debt": "Adeudado a clínica",
+        "onAccount": "A Conta"
+      },
+      "sidebar": {
+        "title": "Resumo",
+        "credit": "Saido a favor",
+        "lastPayment": "Último pagamento",
+        "noLastPayment": "Sem pagamentos ainda",
+        "totalEarned": "Tratamento executado"
+      },
+      "banner": {
+        "debtTitle": "Adeuda {amount} à clínica",
+        "debtDescription": "Total cobrado menor que o tratamento executado.",
+        "creditTitle": "Tem {amount} a seu favor",
+        "creditDescription": "Saldo cobrado acima do tratamento executado."
+      },
+      "cobrar": "Registrar o pagamento",
+      "timeline": {
+        "title": "Movimentos",
+        "empty": "Nenhuma movimentação registrada",
+        "emptyCta": "Registrar o primeiro pagamento",
+        "loadError": "Não foi possível carregar o estado de conta.",
+        "retry": "Tentar novamente",
+        "drPrefix": "Dr. {name}",
+        "types": {
+          "payment": "Pagamento",
+          "refund": "Derevolução",
+          "earned": "Tratamento realizado"
+        },
+        "treatmentStatus": {
+          "planned": "Escalonamento",
+          "performed": "Realizado",
+          "completed": "Completação",
+          "cancelled": "Cancelado",
+          "in_progress": "Em curso"
+        },
+        "rowMenu": {
+          "detail": "Ver pormenor",
+          "refund": "Reembolsar"
+        }
+      },
+      "refundModal": {
+        "title": "Reembolsar o pagamento",
+        "amount": "Valor a devolver",
+        "method": "Método de devolução",
+        "reason": "Motivo",
+        "note": "Detalhes (opcional)",
+        "submit": "Confirmar o reembolso",
+        "cancel": "Cancelar",
+        "errorGeneric": "Não foi possível registrar o reembolso"
+      }
+    },
+    "reports": {
+      "title": "Relatório de cobranças",
+      "subtitle": "Cobranças, reembolsos, saldos de pacientes e tendências do período.",
+      "cardDescription": "Cobranças, reembolsos, saldos de pacientes, antiguidade e tendências.",
+      "period": "Período",
+      "refresh": "Atualizar",
+      "collected": "Cobrado",
+      "refunded": "Devuelto",
+      "net": "Neto",
+      "patientCredit": "Saido a favor pacientes",
+      "patientCreditHint": "A conta ou adiantamentos.",
+      "clinicReceivable": "Recusa de cobrança",
+      "refundRatio": "Taxa de reembolso",
+      "byMethod": "Por método",
+      "byProfessional": "Por profissional",
+      "byProfessionalHint": "Tratamento executado, não cobrado.",
+      "aging": "Antiguidades de cobranças pendentes",
+      "agingHint": "Pacientes com saldo de dívida por antiguidade.",
+      "refunds": "Devoluções por motivo",
+      "refundsHint": "Distribuição de reembolsos por causa registrada.",
+      "bucket": "{range} dias",
+      "unknownProfessional": "Sem profissional",
+      "countShort": "{n} mov.",
+      "countPatients": "{n} pacientes",
+      "granularity": {
+        "day": "Dia",
+        "week": "Semana",
+        "month": "Mes"
+      },
+      "hero": {
+        "netCollected": "Cobrado líquido",
+        "netCollectedHint": "Cobranças menos reembolsos no período.",
+        "receivable": "Recusa de cobrança",
+        "receivableHint": "Tratamento executado ainda não cobrado, por antiguidade.",
+        "vsPrevious": "vs. período anterior",
+        "transactionsCount": "{n} transacções no período"
+      },
+      "trend": {
+        "title": "Evolução da cobrança",
+        "subtitle": "Neto do período. A linha descontínua compara com reembolsos."
+      },
+      "empty": {
+        "noDataTitle": "Sem dados neste intervalo",
+        "noDataDescription": "Ajuste o período ou registre uma cobrança para começar a visualizar o relatório.",
+        "noTrend": "Não há pontos suficientes para desenhar a tendência.",
+        "noMethods": "Sem cobranças por método no período.",
+        "noProfessionals": "Sem tratamento executado no período.",
+        "noReceivable": "Sem pacientes com dívida."
+      },
+      "drilldown": {
+        "viewPayments": "Ver cobranças do período",
+        "viewPatients": "Ver pacientes com dívida"
+      }
+    }
+  }
+}

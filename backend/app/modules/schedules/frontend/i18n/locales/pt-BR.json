@@ -1,0 +1,82 @@
+{
+  "schedules": {
+    "nav": {
+      "clinicHours": "Horário da clínica",
+      "professionalSchedules": "Horários de profissionais"
+    },
+    "settingsCards": {
+      "clinicHoursTitle": "Horário da clínica",
+      "clinicHoursDescription": "Define o horário de abertura semanal e os dias especiais (festivos, horário reduzido).",
+      "professionalHoursTitle": "Horários de profissionais",
+      "professionalHoursDescription": "Configura o horário individual de cada profissional e gere férias ou outros períodos sem disponibilidade."
+    },
+    "clinicHours": {
+      "title": "Horário da clínica",
+      "subtitle": "Define quando abre a clínica a cada dia da semana.",
+      "weeklyTemplate": "Modelo semanal",
+      "overrides": "Datas especiais",
+      "addOverride": "Adicionar uma Data Especial",
+      "editOverride": "Editar a Data Especial",
+      "save": "Salvar as Alterações",
+      "saved": "Horário atualizado",
+      "savedError": "Não foi possível salvar o horário"
+    },
+    "professionalHours": {
+      "title": "Horários de profissionais",
+      "selectProfessional": "Selecione um profissional",
+      "weeklyTemplate": "Horário semanal",
+      "overrides": "Ausências e horários especiais",
+      "addOverride": "Adicionar ausência",
+      "editOverride": "Editar ausência",
+      "save": "Salvar as Alterações",
+      "saved": "Horário atualizado"
+    },
+    "weekday": {
+      "0": "Segunda-feira",
+      "1": "Martes",
+      "2": "Quarta-feira",
+      "3": "Quinta-feira",
+      "4": "Sexta-feira",
+      "5": "Sábado",
+      "6": "Domingo",
+      "closed": "Fechado",
+      "addShift": "Adicionar uma Vez",
+      "removeShift": "Remover a Jogada",
+      "start": "Início",
+      "end": "Fim"
+    },
+    "overrides": {
+      "startDate": "Data Inicial",
+      "endDate": "Data Final",
+      "kind": "Tipo",
+      "reason": "Motivo",
+      "reasonPlaceholder": "Por exemplo: Natal, congresso...",
+      "closed": "Fechado",
+      "customHours": "Horário especial",
+      "unavailable": "Não disponível",
+      "noOverrides": "Sem datas especiais agendadas",
+      "delete": "Remover",
+      "confirmDelete": "Remover este período?",
+      "add": "Adicionar",
+      "save": "Salvar",
+      "cancel": "Cancelar"
+    },
+    "analytics": {
+      "occupancyTitle": "Ocupação por consultório",
+      "utilizationTitle": "Utilização por profissional",
+      "peakHoursTitle": "Horas ponta",
+      "bookedMinutes": "Minutos reservados",
+      "availableMinutes": "Minutos Disponíveis",
+      "rate": "Ocupação",
+      "noData": "Sem dados no intervalo seleccionado"
+    },
+    "availability": {
+      "clinicClosed": "Clínica Fechada",
+      "professionalOff": "Profissional não disponível",
+      "outsideHours": "Fora do horário configurado",
+      "confirmOutside": "Este slot está fora do horário. Criar a consulta de qualquer maneira?",
+      "confirm": "Criar de todos os modos",
+      "cancel": "Cancelar"
+    }
+  }
+}

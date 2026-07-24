@@ -1,0 +1,124 @@
+{
+  "clinicalNotes": {
+    "types": {
+      "administrative": "Administrativa",
+      "diagnosis": "Diagnóstico",
+      "treatment": "Tratamento",
+      "treatment_plan": "Plano",
+      "appointment_clinical": "Clínica",
+      "appointment_administrative": "Administrativa"
+    },
+    "appointment": {
+      "addByType": "Adicionar nota {label}",
+      "empty": "Sem notas nesta consulta. Use os botões acima para adicionar uma."
+    },
+    "feed": {
+      "filterLabel": "Filtros",
+      "filterAll": "Todas",
+      "filterClear": "Remover os Filtros",
+      "filterStatus": "Filtrando {n} de {total} tipos",
+      "addAdministrative": "Nota administrativa",
+      "loadMore": "Carregar Mais",
+      "empty": {
+        "title": "Sem notas ainda",
+        "help": "As notas administrativas, de diagnóstico e de tratamento aparecerão aqui em ordem cronológica."
+      }
+    },
+    "diagnosisSidebar": {
+      "title": "Notas",
+      "addNote": "Adicionar uma nota",
+      "empty": "Sem notas nesta categoria."
+    },
+    "treatmentButton": {
+      "title": "Notas do tratamento",
+      "add": "Adicionar uma nota",
+      "empty": "Sem notas para este tratamento.",
+      "aria": "Notas de tratamento ({n})"
+    },
+    "timeline": {
+      "addPlanNote": "Nota do plano",
+      "empty": "Sem notas ainda.",
+      "emptyForFilter": "Sem notas que correspondam ao filtro.",
+      "source": {
+        "plan": "Plano",
+        "treatment": "Tratamento",
+        "visit": "Visita"
+      }
+    },
+    "byPlan": {
+      "empty": "Este paciente ainda não tem notas clínicas vinculadas a planos.",
+      "planNotesLabel": "Notas do plano",
+      "unknownTreatment": "Tratamento",
+      "noNotesForTreatment": "Sem notas neste tratamento ainda."
+    },
+    "composer": {
+      "placeholder": "Escreva a nota...",
+      "templates": "Modelos",
+      "attach": "Anexar foto ou documento",
+      "bindToTooth": "Associar o dente {n}"
+    },
+    "linked": {
+      "tooth": "Diente {n}",
+      "treatment": "Tratamento",
+      "treatmentOnTooth": "{label} (diente {n})",
+      "plan": "Plano",
+      "planNamed": "Plano: {label}"
+    },
+    "actions": {
+      "showMore": "Ver mais",
+      "showLess": "Ver menos",
+      "openLinked": "Abrir o Contexto"
+    },
+    "author": {
+      "unknown": "Autor desconhecido"
+    },
+    "time": {
+      "justNow": "Agora mesmo",
+      "minutesAgo": "{n} min",
+      "hoursAgo": "{n} h",
+      "daysAgo": "{n} d"
+    },
+    "toasts": {
+      "saved": "Nota Salva",
+      "deleted": "Nota removida",
+      "saveFailed": "Não foi possível salvar a nota"
+    },
+    "confirms": {
+      "delete": "A remoção desta nota? Pode ser recuperada contactando-se com suporte."
+    },
+    "templates": {
+      "endo": {
+        "singleVisit": "Endodoncia (sessão única)",
+        "multiVisit": "Endodoncia (varias sessões)"
+      },
+      "perio": {
+        "scaling": "Tartrectomia / RAR"
+      },
+      "implant": {
+        "placement": "Colocação de implante"
+      },
+      "diagnosis": {
+        "caries": "Caries",
+        "periapical": "Lesão periapical"
+      },
+      "admin": {
+        "phoneCall": "Chamada do paciente",
+        "reschedule": "Pedido de alteração de consulta"
+      },
+      "general": {
+        "followUp": "Acompanhamento geral"
+      }
+    },
+    "templateBodies": {
+      "endo_single_visit": "Diagnóstico: Anestesia: Canais localizados: Comprimento de trabalho: Obturação: Post-op:",
+      "endo_multi_visit": "Sessão: Canais trabalhados: Medicação intracanala: Próxima consulta:",
+      "perio_scaling": "Corantes tratados: Profundidade de sondagem: Sangramento ao sondagem: Indicações higiene:",
+      "implant_placement": "Implante (marca / diâmetro / comprimento): Torque final (Ncm): Estabilidade primária: Injerto: Post-op:",
+      "diagnosis_caries": "Hallazgo: cáries Profundidade: Sintomas: Teste de vitalidade: Tratamento sugerido:",
+      "diagnosis_periapical": "Lesão periapical Diente: Radiografia: Testes (percussão, palpação): Diagnóstico:",
+      "admin_phone_call": "Chamada do paciente: Motivo: Ação tomada: Acompanhamento:",
+      "admin_reschedule": "Solicita mudança de consulta: Data actual: Nova proposta:",
+      "general_follow_up": "Hallazgos: Procedimento realizado: Indicações ao paciente:"
+    }
+  }
+}

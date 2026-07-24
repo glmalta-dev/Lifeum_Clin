@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}{% if is_expired %}O seu certificado Verifactu já expirou{% else %}O seu certificado Verifactu expira em breve{% endif %}{% endblock %}
+
+{% block content %}
+<h2>Olá {{ admin_name }},</h2>
+
+{% if is_expired %}
+<div class="alert alert-error">
+    O certificado digital da clínica <strong>{{ clinic_name }}</strong> usado para assinar as remessas para a AEAT (Veri*Factu) <strong>já expirou</strong>. Enquanto não o renove, os registros ficarão em fila e a AEAT rejeitará qualquer envio.
+</div>
+{% else %}
+<div class="alert alert-warning">
+    O certificado digital da clínica <strong>{{ clinic_name }}</strong> usado para assinar as remessas para a AEAT (Veri*Factu) expira em <strong>{{ days_left }} dia{% if days_left != 1 %}s{% endif %}</strong>. Recomendamos renová-lo antes da data-limite para que o faturamento não seja interrompido.
+</div>
+{% endif %}
+
+<div class="info-box">
+    <div class="label">Titular do certificado</div>
+    <div class="value">{{ subject_cn or '—' }}</div>
+</div>
+
+<div class="info-box">
+    <div class="label">Data de validade</div>
+    <div class="value">{{ valid_until.strftime('%d/%m/%Y') }}</div>
+</div>
+
+<h3 style="margin-top: 24px; margin-bottom: 12px; font-size: 16px; font-weight: 600;">O que você precisa fazer?</h3>
+
+<ol style="padding-left: 20px; color: #3f3f46;">
+    <li style="margin-bottom: 8px;">Solicite um novo certificado à FNMT (Representante de Pessoa Jurídica, Pessoa Física ou Selo de Empresa).</li>
+    <li style="margin-bottom: 8px;">Entre no DentalPin como administrador e acesse <em>Configurações → Verifactu → Certificado</em>.</li>
+    <li style="margin-bottom: 8px;">Envie o novo arquivo <code>.pfx</code> e informe sua senha. O certificado anterior ficará arquivado para auditoria.</li>
+</ol>
+
+<p>Se precisar de ajuda, responda a este e-mail e orientaremos você passo a passo.</p>
+{% endblock %}

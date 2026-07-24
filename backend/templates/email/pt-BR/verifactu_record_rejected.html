@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Fatura rejeitada por AEAT — ação requerida{% endblock %}
+
+{% block content %}
+<h2>Olá {{ admin_name }},</h2>
+
+<div class="alert alert-error">
+    A AEAT <strong>rejeitou</strong> o registro Verifactu da fatura <strong>{{ invoice_number }}</strong> da clínica <strong>{{ clinic_name }}</strong>. Enquanto o problema não for resolvido, <strong>não será possível emitir novas faturas</strong>, pois a cadeia de hashes ficaria comprometida.
+</div>
+
+<div class="info-box">
+    <div class="label">Fatura</div>
+    <div class="value">{{ invoice_number }}</div>
+</div>
+
+<div class="info-box">
+    <div class="label">Código AEAT</div>
+    <div class="value">{{ codigo_error or '—' }}</div>
+</div>
+
+<div class="info-box">
+    <div class="label">Motivo</div>
+    <div class="value">{{ friendly_message }}</div>
+</div>
+
+<h3 style="margin-top: 24px; margin-bottom: 12px; font-size: 16px; font-weight: 600;">O que fazer agora?</h3>
+
+<ol style="padding-left: 20px; color: #3f3f46;">
+    {% if suggested_cta == 'edit_clinic' %}
+    <li style="margin-bottom: 8px;">Acesse <em>Configurações → Clínica</em> e revise o CIF/NIF da clínica.</li>
+    <li style="margin-bottom: 8px;">Volte para <em>Configurações → Verifactu → Fila</em> e clique em <strong>«Regenerar e reenviar»</strong>.</li>
+    {% elif suggested_cta == 'edit_billing_party' %}
+    <li style="margin-bottom: 8px;">Abra a fatura {{ invoice_number }} e clique em <strong>«Editar dados do cliente»</strong> no aviso vermelho.</li>
+    <li style="margin-bottom: 8px;">Após salvar, o registro será reenviado automaticamente.</li>
+    {% elif suggested_cta == 'edit_lines' %}
+    <li style="margin-bottom: 8px;">Revise o mapeamento do IVA e os valores da fatura {{ invoice_number }}.</li>
+    <li style="margin-bottom: 8px;">Crie uma nota retificadora se a fatura já estava paga ou reemita-a se ainda era rascunho.</li>
+    {% else %}
+    <li style="margin-bottom: 8px;">Acesse <em>Configurações → Verifactu → Fila</em> para ver os detalhes da rejeição.</li>
+    <li style="margin-bottom: 8px;">Se a causa não estiver clara, entre em contato com o suporte anexando o código de erro.</li>
+    {% endif %}
+</ol>
+
+{% if queue_url %}
+<p style="margin-top: 20px;">
+    <a href="{{ queue_url }}" style="display: inline-block; padding: 10px 16px; background: #18181b; color: #fff; text-decoration: none; border-radius: 6px;">Abrir a fila do Verifactu</a>
+</p>
+{% endif %}
+{% endblock %}

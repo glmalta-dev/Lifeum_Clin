@@ -1,0 +1,2983 @@
+{
+  "app": {
+    "name": "DentalPin",
+    "tagline": "Gestão de clínica odontológica"
+  },
+  "demo": {
+    "bannerMessage": "Demo pública — não informe dados reais de pacientes. A base de dados é reiniciada periodicamente.",
+    "bannerDismiss": "Fechar",
+    "credentialsTitle": "Credenciais da demo",
+    "credentialsNote": "Só para avaliação — visíveis porque esta é uma instância de demo pública.",
+    "copyEmail": "Copiar o E-mail",
+    "copyPassword": "Copiar a senha",
+    "copied": "Copiar para a Área de Transferência"
+  },
+  "nav": {
+    "dashboard": "Início",
+    "patients": "Pacientes",
+    "appointments": "Agenda",
+    "recalls": "Lembretes",
+    "treatmentPlans": "Planos de tratamento",
+    "budgets": "Orçamentos",
+    "invoices": "Faturas",
+    "reports": "Relatórios",
+    "settings": "Configuração",
+    "catalog": "Catálogo",
+    "menu": "Menu",
+    "openMenu": "Abrir o Menu",
+    "close": "Fechar",
+    "toggleSidebar": "Alternar a Barra Lateral",
+    "defaultClinicName": "Clínica"
+  },
+  "auth": {
+    "login": "Entrar",
+    "logout": "Sair",
+    "email": "E-mail",
+    "password": "Senha",
+    "loginButton": "Entrar",
+    "loginSuccess": "Sessão iniciada com sucesso",
+    "invalidCredentials": "E-mail ou senha incorretas",
+    "emailRequired": "Informe seu e-mail",
+    "passwordRequired": "Informe sua senha",
+    "emailInvalid": "O e-mail não é válido",
+    "accountInactive": "A sua conta está desativada. Entre em contato com o administrador",
+    "tooManyAttempts": "Muitas tentativas. Tente novamente em alguns minutos",
+    "sessionExpired": "A sua sessão terminou",
+    "networkError": "Não foi possível conectar ao servidor",
+    "serverError": "O servidor não está disponível. Tente novamente em alguns minutos",
+    "unknownError": "Erro inesperado. Tente novamente"
+  },
+  "setup": {
+    "title": "Configuração Inicial",
+    "subtitle": "Crie a conta de administrador e sua clínica para começar",
+    "stepAccount": "Conta de administrador",
+    "stepClinic": "Dados da clínica",
+    "firstName": "Nome",
+    "lastName": "Sobrenome",
+    "email": "E-mail",
+    "password": "Senha",
+    "passwordConfirm": "Repita a senha",
+    "passwordHint": "Mínimo 8 caracteres, com letras e números",
+    "clinicName": "Nome da clínica",
+    "taxId": "CIF / NIF",
+    "next": "Seguinte",
+    "back": "Parar",
+    "submit": "Criar e começar",
+    "success": "Tudo pronto! Bem-vindo ao DentalPin",
+    "firstNameRequired": "Informe o nome",
+    "lastNameRequired": "Informe o sobrenome",
+    "emailRequired": "Informe o e-mail",
+    "emailInvalid": "O e-mail não é válido",
+    "passwordRequired": "Informe uma senha",
+    "passwordTooShort": "A senha deve ter pelo menos 8 caracteres",
+    "passwordWeak": "A senha deve incluir letras e números",
+    "passwordMismatch": "As senhas não coincidem",
+    "clinicNameRequired": "Informe o nome da clínica",
+    "taxIdRequired": "Informe o CIF / NIF",
+    "alreadyInitialized": "O sistema já está configurado. Inicia sessão.",
+    "error": "Não foi possível completar a configuração. Tente novamente"
+  },
+  "actions": {
+    "edit": "Editar",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "create": "Criar",
+    "delete": "Remover",
+    "close": "Fechar",
+    "remove": "Remover"
+  },
+  "patients": {
+    "title": "Pacientes",
+    "create": "Novo paciente",
+    "edit": "Editar o paciente",
+    "search": "Procurar paciente...",
+    "searchPlaceholder": "Nome ou telefone",
+    "noResults": "Não foram encontrados pacientes",
+    "empty": "Não existem pacientes registrados",
+    "emptyAction": "Criar primeiro paciente",
+    "name": "Nome",
+    "firstName": "Nome",
+    "lastName": "Sobrenome",
+    "phone": "Telefone",
+    "email": "Email",
+    "dateOfBirth": "Data de nascimento",
+    "notes": "Notas",
+    "created": "Paciente criado",
+    "updated": "Paciente atualizado",
+    "archived": "Paciente Arquivado",
+    "notFound": "Paciente não encontrado",
+    "archiveConfirm": "Arquivar paciente {name}?",
+    "archiveDescription": "Esta ação irá esconder o paciente das buscas. As consultas existentes não serão removidas.",
+    "cancel": "Cancelar",
+    "archive": "Arquivar",
+    "dangerZone": {
+      "title": "Zona perigosa",
+      "archiveHelp": "Arquive o paciente para ocultá-lo das buscas. As consultas e o histórico serão preservados."
+    },
+    "billingSection": "Dados de faturamento",
+    "billingSectionHint": "Estes dados serão usados automaticamente na criação de faturas para este paciente.",
+    "editingBillingForInvoice": "A editar os dados de faturamento. As alterações serão refletidas na fatura.",
+    "returnToInvoice": "Voltar à fatura",
+    "billingName": "Nome/Razão social",
+    "billingNamePlaceholder": "Nome ou razão social para faturas",
+    "billingTaxId": "NIF/CIF",
+    "billingEmail": "Email de faturamento",
+    "billingAddress": "Endereço de faturamento",
+    "billingComplete": "Dados completos",
+    "billingIncomplete": "Faltam dados",
+    "demographics": "Dados demográficos",
+    "nationalId": "Documento de Identidade",
+    "nationalIdType": "Tipo de Documento",
+    "passport": "Passaporte",
+    "profession": "Profesão",
+    "workplace": "Local de trabalho",
+    "years": "anos",
+    "status": {
+      "active": "Ativo",
+      "archived": "Arquivado"
+    },
+    "filters": {
+      "status": "Estado",
+      "city": "Cidade",
+      "withDebt": "Com dívida",
+      "doNotContact": "Não entrar em contato",
+      "doNotContactOnly": "Apenas não entrar em contato",
+      "doNotContactOnlyContactable": "Apenas contactáveis"
+    },
+    "columns": {
+      "city": "Cidade",
+      "contact": "Contato",
+      "debt": "Deuda"
+    },
+    "sort": {
+      "lastVisit": "Última visita",
+      "lastName": "Sobrenome",
+      "firstName": "Nome",
+      "createdAt": "Registro",
+      "updatedAt": "Editado recentemente"
+    },
+    "doNotContact": {
+      "label": "Não entrar em contato",
+      "hint": "O paciente não aparecerá na lista de chamadas ou em envios automatizados",
+      "badge": "Não entrar em contato"
+    },
+    "gender": {
+      "label": "Género",
+      "select": "Selecionar o Género",
+      "male": "Masculino",
+      "female": "Femenino",
+      "other": "Outro",
+      "preferNotSay": "Prefiro não dizer"
+    },
+    "emergencyContact": {
+      "title": "Contato de emergência",
+      "hasContact": "Tem contato de emergência",
+      "noContact": "Não há contato de emergência registrado",
+      "name": "Nome completo",
+      "namePlaceholder": "Nome do contato",
+      "relationship": "Relação",
+      "relationshipPlaceholder": "Selecionar a Relação",
+      "phone": "Telefone",
+      "phonePlaceholder": "Telefone do contato",
+      "email": "Email",
+      "emailPlaceholder": "E-mail do contato",
+      "isLegalGuardian": "É tutor legal",
+      "remove": "Remover o Contato",
+      "relationships": {
+        "spouse": "Cónyuge",
+        "parent": "Pai/Mãe",
+        "child": "Filho/a",
+        "sibling": "Irmão/a",
+        "friend": "Amigo/a",
+        "other": "Outro"
+      }
+    },
+    "legalGuardian": {
+      "title": "Tutor Legal",
+      "hasGuardian": "Tem tutor legal registrado",
+      "noGuardian": "Não há tutor legal registrado",
+      "required": "Obrigatório para pacientes com idade inferior",
+      "name": "Nome completo",
+      "namePlaceholder": "Nome do tutor",
+      "relationship": "Relação",
+      "relationshipPlaceholder": "Selecionar a Relação",
+      "dni": "DNI/NIE",
+      "dniPlaceholder": "Documento de Identidade",
+      "phone": "Telefone",
+      "phonePlaceholder": "Telefone do tutor",
+      "email": "Email",
+      "emailPlaceholder": "Email do tutor",
+      "address": "Endereço",
+      "addressPlaceholder": "Endereço do tutor",
+      "notes": "Notas",
+      "notesPlaceholder": "Observações adicionais...",
+      "remove": "Remover o tutor",
+      "relationships": {
+        "parent": "Pai/Mãe",
+        "grandparent": "Abuelo/a",
+        "legal_tutor": "Tutor legal designado",
+        "other": "Outro"
+      }
+    },
+    "medicalHistory": {
+      "title": "Histórico médico",
+      "save": "Salvar o Histórico",
+      "fetchError": "Erro ao carregar o histórico médico",
+      "saveSuccess": "Histórico médico salvo",
+      "saveError": "Erro ao salvar o histórico médico",
+      "allergies": "Alergias",
+      "allergiesCount": "{n} alergia | {n} alergias",
+      "onAnticoagulants": "Em tratamento anticoagulante",
+      "allergyName": "Nome da alergia",
+      "type": "Tipo",
+      "allergyTypes": {
+        "drug": "Medicamento",
+        "food": "Comida",
+        "material": "Material",
+        "environmental": "Ambiental"
+      },
+      "severity": {
+        "low": "Baixa",
+        "medium": "Média",
+        "high": "Alta",
+        "critical": "Crítica"
+      },
+      "medications": "Medicamentos",
+      "medicationName": "Nome do medicamento",
+      "dosage": "Dose",
+      "frequency": "Frequência",
+      "systemicDiseases": "Doenças sistémicas",
+      "diseaseName": "Nome da doença",
+      "diseaseTypes": {
+        "cardiovascular": "Cardiovascular",
+        "respiratory": "Respiratória",
+        "endocrine": "Endocrina",
+        "neurological": "Neurológica",
+        "autoimmune": "Auto-inmune",
+        "other": "Outra"
+      },
+      "critical": "Crítica",
+      "controlled": "Controlada",
+      "notControlled": "Não controlada",
+      "specialConditions": "Condições especiais",
+      "pregnant": "Embaraçada",
+      "pregnancyWeek": "Semana de gestação",
+      "lactating": "Aleitamento",
+      "anticoagulants": "Anticoagulantes",
+      "anticoagulantMedication": "Medicamento anticoagulante",
+      "inrValue": "Valor INR",
+      "anesthesiaReaction": "Reação à anestesia",
+      "anesthesiaReactionDetails": "Detalhes da reação",
+      "bruxism": "Bruxismo",
+      "lifestyle": "Estilo de vida",
+      "smoker": "Fumador",
+      "smokingFrequency": "Cigarros/dia",
+      "alcoholConsumption": "Consumo de álcool",
+      "alcohol": {
+        "none": "Não consumir",
+        "occasional": "Ocasional",
+        "moderate": "Moderado",
+        "heavy": "Frequente"
+      },
+      "surgicalHistory": "Histórico cirúrgico",
+      "procedure": "Processo"
+    },
+    "timeline": {
+      "empty": "Ainda sem atividade registrada",
+      "emptyFiltered": "Sem eventos nesta categoria",
+      "clearFilter": "Ver toda a atividade",
+      "endOfTimeline": "Fim do Histórico",
+      "totalEntries": "{count} entrada | {count} entradas",
+      "groups": {
+        "today": "Hoje",
+        "yesterday": "Ontem",
+        "thisWeek": "Esta semana",
+        "thisMonth": "Este mês",
+        "earlier": "Anterior"
+      },
+      "author": "por {name}",
+      "meta": {
+        "cabinet": "Consultório {name}",
+        "teeth": "Dientes: {list}",
+        "total": "Total: {amount}",
+        "number": "Não {value}",
+        "via": "Via {channel}",
+        "template": "{key}",
+        "docType": "Tipo: {type}"
+      },
+      "categories": {
+        "all": "Todas",
+        "visit": "Visitas",
+        "treatment": "Tratamentos",
+        "financial": "Financeiro",
+        "communication": "Comunicações",
+        "medical": "Histórico médico",
+        "document": "Documentos",
+        "note": "Notas clínicas"
+      }
+    },
+    "alerts": {
+      "title": "{count} alerta | {count} alertas",
+      "label": "Alertas clínicos"
+    },
+    "editDemographics": "Editar os Dados demográficos",
+    "editEmergencyContact": "Editar o Contato de Emergência",
+    "editLegalGuardian": "Editar o tutor legal",
+    "editBilling": "Editar os Dados de faturamento",
+    "editMedicalHistory": "Editar o Histórico médico",
+    "medicalSnapshot": {
+      "title": "Informação médica",
+      "allergiesLabel": "Alergias",
+      "allergiesEmpty": "Sem alergias conhecidas",
+      "allergiesNotReviewed": "Histórico médico não registrado",
+      "completeHistory": "Completar o Histórico",
+      "reviewedOn": "Revisado o {date}",
+      "conditions": {
+        "pregnantWeek": "Gravidez · sem. {week}",
+        "anticoagulantInr": "Anticoagulada · INR {inr}",
+        "smokerFreq": "Fumadora · {freq}/dia"
+      }
+    },
+    "visitSummary": {
+      "title": "Resumo das visitas",
+      "lastVisit": "Última visita",
+      "nextAppointment": "Próxima Consulta",
+      "noLastVisit": "Sem visitas prévias",
+      "noNextAppointment": "Sem consulta programada"
+    },
+    "personalInfo": {
+      "title": "Dados Pessoais",
+      "ageLabel": "{age} anos",
+      "birthWithAge": "{date} ({age} anos)"
+    },
+    "contactInfo": {
+      "title": "Contato",
+      "copyPhone": "Copiar o Telefone",
+      "copyEmail": "Copiar o E-mail",
+      "address": "Endereço",
+      "addEmergency": "Adicionar contato de emergência",
+      "addGuardian": "Adicionar um tutor legal",
+      "guardianRequired": "Tutor legal requerido"
+    },
+    "administrative": {
+      "title": "Administração"
+    },
+    "header": {
+      "ariaLabel": "Cabeçalho do paciente"
+    },
+    "quickActions": {
+      "ariaLabel": "Ações rápidas do paciente"
+    }
+  },
+  "patientDetail": {
+    "tabs": {
+      "summary": "Resumo",
+      "info": "Info",
+      "clinical": "Clínica",
+      "odontogram": "Odontograma",
+      "administration": "Administração",
+      "history": "Histórial",
+      "timeline": "Atividade",
+      "appointments": "Consultas",
+      "budgets": "Orçamentos",
+      "billing": "Faturamento",
+      "payments": "Pagamentos",
+      "documents": "Documentos",
+      "gallery": "Galeria"
+    },
+    "historyPlaceholder": "Notas clínicas disponíveis em futura versão",
+    "noAppointments": "Este paciente não tem consultas",
+    "scheduleAppointment": "Agendar consulta",
+    "noBudgets": "Este paciente não tem orçamentos",
+    "createBudget": "Criar orçamento",
+    "viewAllBudgets": "Ver todos os orçamentos",
+    "activePlan": "Plano ativo",
+    "noActivePlan": "Sem plano ativo",
+    "viewPlan": "Abrir um Plano",
+    "createPlan": "Criar um Plano",
+    "nextAppointment": "Próxima Consulta",
+    "noUpcomingAppointments": "Sem consultas agendadas",
+    "openAppointment": "Abrir Consulta",
+    "reschedule": "Reagendar",
+    "balance": "Saldo",
+    "collect": "Cobrar",
+    "viewLedger": "Abrir as cobranças",
+    "noPayments": "Sem jogadas",
+    "diagnoses": "Diagnósticos",
+    "pending": "sem tratar",
+    "noDiagnoses": "Sem resultados pendentes",
+    "openOdontogram": "Abrir odontograma",
+    "medicalHistory": "Histórico médico",
+    "completeMedicalHistory": "Histórico médico não preenchido. Complete-o para registrar alergias, condições e medicamentos.",
+    "editMedicalHistory": "Editar o Histórico",
+    "quickActions": "Ações rápidas",
+    "edit": "Editar",
+    "editPatient": "Editar o paciente",
+    "noSummaryCards": "Não há módulos registrados no resumo.",
+    "actions": {
+      "label": "Ações",
+      "newAppointment": "Consulta",
+      "collect": "Cobrar",
+      "newNote": "Nota",
+      "newBudget": "Orçamento",
+      "uploadDocument": "Documento"
+    }
+  },
+  "patientBilling": {
+    "totalBudgeted": "Total orçamental",
+    "workInProgress": "Trabalho em curso",
+    "workCompleted": "Trabalho Completo",
+    "totalInvoiced": "Total faturado",
+    "totalPaid": "Total pago",
+    "balancePending": "Recusa de cobrança",
+    "invoices": "Faturas",
+    "createInvoice": "Criar a fatura",
+    "noInvoices": "Este paciente não tem faturas",
+    "pending": "Pendente"
+  },
+  "odontogram": {
+    "title": "Odontograma",
+    "tooth": "Diente",
+    "globals": {
+      "category": "Boca completa",
+      "applied": "{name} adicionado ao plano",
+      "archPickerTitle": "Em que arcada aplicar \"{name}\"?",
+      "upperArch": "Arcada Superior",
+      "lowerArch": "Arcada Inferior"
+    },
+    "selectCondition": "Selecionar a Condição",
+    "readOnly": "Apenas leitura",
+    "legend": "Legenda",
+    "statusLegend": "Estado do tratamento",
+    "toothPosition": "Posição do dente",
+    "displaced": "Deslocamento",
+    "rotated": "Rotado",
+    "dentition": {
+      "permanent": "Permanente",
+      "deciduous": "Temporal",
+      "toggle": "Mudar dentição"
+    },
+    "quadrants": {
+      "upper": "Arcada Superior",
+      "lower": "Arcada Inferior",
+      "upperRight": "Superior Direito",
+      "upperLeft": "Superior Esquerdo",
+      "lowerRight": "Inferior direito",
+      "lowerLeft": "Inferior Esquerdo"
+    },
+    "surfaces": {
+      "M": "Mesial",
+      "D": "Distal",
+      "O": "Oclusal",
+      "V": "Vestibular",
+      "L": "Lingual"
+    },
+    "conditions": {
+      "healthy": "Sano",
+      "caries": "Caries",
+      "filling": "Obturação",
+      "crown": "Coroa",
+      "missing": "Ausente",
+      "root_canal": "Endodoncia",
+      "implant": "Implante",
+      "bridge_pontic": "Póntico",
+      "bridge_abutment": "Pilar de Ponte",
+      "extraction_indicated": "Extracção Indicada",
+      "sealant": "Sellador",
+      "fracture": "Fractura"
+    },
+    "history": {
+      "title": "Histórico de Alterações",
+      "noChanges": "Não existem alterações registradas",
+      "changedBy": "Modificado por",
+      "changeTypes": {
+        "created": "Criado",
+        "general_condition": "Condição geral",
+        "surface_update": "Atualização da superfície",
+        "note": "Nota"
+      }
+    },
+    "messages": {
+      "updated": "Odontograma atualizado",
+      "error": "Erro ao Atualizar odontograma",
+      "loadError": "Não foi possível carregar o odontograma"
+    },
+    "actions": {
+      "save": "Salvar",
+      "reset": "Reiniciar",
+      "print": "Imprimir"
+    },
+    "status": {
+      "existing": "Hayte",
+      "planned": "Escalonamento"
+    },
+    "treatments": {
+      "title": "Tratamentos",
+      "addTreatment": "Adicionar Tratamento",
+      "selectStatus": "Selecionar o Estado",
+      "noTreatments": "Não existem tratamentos registrados",
+      "markPerformed": "Marcar como Realizado",
+      "categories": {
+        "diagnostico": "Diagnóstico",
+        "restauradora": "Repor",
+        "cirugia": "Cirurgia",
+        "endodoncia": "Endodoncia",
+        "ortodoncia": "Ortodoncia"
+      },
+      "types": {
+        "pulpitis": "Pulpitis",
+        "caries": "Caries",
+        "incipient_caries": "Caries incipiente",
+        "pigmentation": "Pigmentação",
+        "fracture": "Fractura",
+        "missing": "Ausente",
+        "periapical_small": "Periapical <2mm",
+        "periapical_medium": "Periapical 2-4mm",
+        "periapical_large": "Periapical >4mm",
+        "rotated": "Rotado",
+        "displaced": "Deslocamento",
+        "unerupted": "Não erupcionado",
+        "filling_composite": "Obturação composite",
+        "filling_amalgam": "Obturação amalgama",
+        "filling_temporary": "Obturação temporária",
+        "sealant": "Sellador",
+        "veneer": "Carilla",
+        "inlay": "Inlay",
+        "overlay": "Overlay",
+        "crown": "Coroa",
+        "crown_on_implant": "Coroa sobre implante",
+        "provisional_crown_on_implant": "Coroa provisória sobre implante",
+        "pontic": "Póntico",
+        "bridge_abutment": "Pilar de Ponte",
+        "extraction": "Exodoncia",
+        "implant": "Implante",
+        "apicoectomy": "Apicectomia",
+        "root_canal_full": "Endodoncia completa",
+        "root_canal_two_thirds": "Endodoncia 2/3",
+        "root_canal_half": "Endodoncia 1/2",
+        "post": "Perno",
+        "root_canal_overfill": "Endodoncia fora do canal",
+        "bracket": "Bracket",
+        "tube": "Tubo",
+        "band": "Banda",
+        "attachment": "Atache",
+        "retainer": "Retenedor",
+        "filling": "Obturação",
+        "root_canal": "Endodoncia",
+        "bridge_pontic": "Póntico",
+        "rotate": "Rotado",
+        "displace": "Deslocamento",
+        "splint": "Férula",
+        "migrated": "Tratamento geral"
+      },
+      "treatmentAdded": "Tratamento adicionado",
+      "treatmentPerformed": "Tratamento marcado como realizado",
+      "treatmentDeleted": "Tratamento eliminado",
+      "status": {
+        "existing": "Hayte",
+        "planned": "Escalonamento"
+      }
+    },
+    "position": {
+      "displaced": "Deslocamento",
+      "rotated": "Rotado",
+      "normal": "Normal"
+    },
+    "views": {
+      "occlusal": "Visualização Oclusal",
+      "lateral": "Visualização Lateral",
+      "dual": "Visualização Dual"
+    },
+    "selectSurfaces": "Selecionar as Superfícies",
+    "selectedSurfaces": "Superfícies seleccionadas",
+    "surfacesSelected": "superfície (s) seleccionada( s)",
+    "instructions": {
+      "selectTreatment": "Selecione um tratamento para aplicar",
+      "clickTooth": "Clique no dente para aplicar"
+    },
+    "addToPlan": "Adicionar ao Plano",
+    "noPlan": "Sem plano",
+    "createNewPlan": "Criar um novo plano...",
+    "applyTo": "Aplicar a",
+    "oneTooth": "1 dente",
+    "multipleTeeth": "Múltiplos dentes",
+    "surfacePricingHint": "Preço por superfícies: {range}",
+    "toothNames": {
+      "centralIncisor": "Incisivo central",
+      "lateralIncisor": "Incisivo lateral",
+      "canine": "Canino",
+      "firstPremolar": "Primeiro pré-molar",
+      "secondPremolar": "Segundo pré-molar",
+      "firstMolar": "Primeiro molar",
+      "secondMolar": "Segundo molar",
+      "thirdMolar": "Terceiro molar"
+    },
+    "positions": {
+      "upper": "superior",
+      "lower": "inferior",
+      "left": "esquerdo",
+      "right": "direito"
+    },
+    "tooltip": {
+      "clickToEdit": "Clique para editar"
+    },
+    "planning": "Escalonar",
+    "diagnosisMode": "Diagnóstico",
+    "treatmentList": {
+      "title": "Lista de Tratamentos",
+      "noTreatments": "Não existem tratamentos registrados"
+    },
+    "changeHistory": {
+      "title": "Histórico de Alterações",
+      "noChanges": "Não existem alterações registradas",
+      "treatmentAdded": "Tratamento"
+    },
+    "timeline": {
+      "title": "Histórico Temporário",
+      "viewingDate": "Vendo: {date}",
+      "viewingHistory": "Você está vendo o estado histórico do odontograma",
+      "returnToNow": "Voltar ao estado atual",
+      "noHistory": "Sem histórico prévio"
+    },
+    "multiTooth": {
+      "bridge": {
+        "label": "Ponte fixa"
+      },
+      "splint": {
+        "label": "Férula"
+      },
+      "veneers": {
+        "label": "Carilhas múltiplas"
+      },
+      "crowns": {
+        "label": "Coroas múltiplas"
+      },
+      "pillar": "pilar",
+      "pontic": "Póntico",
+      "roleHint": "Clique em um dente para alternar entre pilar e pôntico.",
+      "needPillar": "A ponte precisa pelo menos de um dente pilar.",
+      "confirmHint": "Você vai criar um grupo de tratamento com {n} dentes.",
+      "willBePlanned": "O grupo será marcado como planejado.",
+      "willBeExisting": "O grupo será registrado como existente.",
+      "hints": {
+        "range": "Clique no dente inicial e depois no dente final",
+        "free": "Clique para adicionar ou remover dentes"
+      },
+      "errors": {
+        "tooFew": "São necessários mínimos {n} dentes",
+        "tooMany": "Máximo {n} dentes",
+        "sameArchRequired": "Os dentes devem estar na mesma arcada"
+      },
+      "sectionLabel": "Tratamento multi-diente"
+    }
+  },
+  "clinical": {
+    "modes": {
+      "history": "Histórico",
+      "diagnosis": "Diagnóstico",
+      "plans": "Planos de tratamento",
+      "appointments": "Consultas"
+    },
+    "history": {
+      "stateAt": "Estado a data",
+      "changesOnDate": "Alterações nesta data",
+      "noChanges": "Sem alterações registradas"
+    },
+    "diagnosis": {
+      "registeredConditions": "Condições diagnosticadas",
+      "registerConditions": "Registrar as condições",
+      "noConditions": "Sem condições registradas",
+      "startDiagnosis": "Selecione um dente e adiciona condições existentes",
+      "generalConditions": "Condições gerais",
+      "readyToCreatePlan": "Diagnóstico completo?",
+      "createPlan": "Criar Plano de Tratamento",
+      "continuePlan": "Continuar o Plano \"{name}\"",
+      "selectPlan": "Selecionar o Plano",
+      "continue": "Continuar",
+      "odontogramTab": "Odontograma"
+    },
+    "plans": {
+      "title": "Planos de Tratamento",
+      "create": "Novo Plano",
+      "backToList": "Voltar a planos",
+      "treatments": "Tratamentos do Plano",
+      "addTreatment": "Adicionar Tratamento",
+      "total": "Total",
+      "activate": "Ativar o Plano",
+      "generateBudget": "Gerar o Orçamento",
+      "empty": "Sem planos de tratamento",
+      "emptyDescription": "Crie um plano para organizar os tratamentos do paciente",
+      "createFirst": "Criar um primeiro plano",
+      "active": "Planos Activos",
+      "drafts": "Rascunhos",
+      "completed": "Completação",
+      "closed": "Fechados",
+      "other": "Outros",
+      "noItems": "Sem tratamentos no plano",
+      "markComplete": "Marcar como Completação",
+      "removeItem": "Remover do Plano",
+      "sessions": {
+        "progress": "{done}/{total} sessões",
+        "markDone": "Marcar a Sessão realizada",
+        "cancel": "Cancelar a Sessão",
+        "markedDone": "Sessão realizada",
+        "cancelled": "Sessão cancelada",
+        "untitled": "Sessão {n}"
+      },
+      "unknownTreatment": "Tratamento",
+      "odontogram": "Odontograma",
+      "pending": "Pendente",
+      "dragToReorder": "Arrastar para reordenar",
+      "reorderHint": "Use Alt + setas para mover",
+      "emptyDraft": {
+        "title": "Escalonar os tratamentos",
+        "step1": "Escolha um tratamento na barra inferior",
+        "step2": "Clique num dente do odontograma",
+        "step3": "Confirma o plano para gerar orçamento e consultas"
+      },
+      "steps": {
+        "plan": "Escalonar",
+        "confirm": "Confirmar",
+        "inProgress": "Em curso"
+      },
+      "confirmCta": {
+        "titleWithItems": "Confirmar o Plano",
+        "subtitleWithItems": "Ao confirmar, o orçamento e o agendamento de consultas serão liberados.",
+        "empty": "Adiciona pelo menos um tratamento para confirmar o plano"
+      },
+      "ghostHint": "Disponível após confirmar o plano",
+      "addedToPlan": "Adicionado ao plano",
+      "addingToPlan": "Adicionando a este plano",
+      "cancelPlan": "Cancelar o Plano",
+      "locked": {
+        "title": "Plano bloqueado",
+        "subtitle": "Orçamento {number} emitido. Para editar tratamentos, use Reabrir (se estiver pendente) ou Renegociar o orçamento.",
+        "viewBudget": "Ver orçamento"
+      }
+    },
+    "tooth": "Diente"
+  },
+  "appointments": {
+    "title": "Agenda",
+    "create": "Nova Consulta",
+    "edit": "Editar Consulta",
+    "today": "Hoje",
+    "tomorrow": "Amanhã",
+    "week": "Semana",
+    "prevWeek": "Semana anterior",
+    "nextWeek": "Semana Seguinte",
+    "selectPatient": "Selecionar o paciente",
+    "selectProfessional": "Selecionar o Profissional",
+    "openPatientFile": "Abrir uma Página",
+    "patient": "Paciente",
+    "professional": "Profissional",
+    "cabinet": "Consultório",
+    "date": "Data",
+    "time": "Hora",
+    "startTime": "Hora Inicial",
+    "duration": "Duração",
+    "treatmentType": "Tipo de tratamento",
+    "treatments": "Tratamentos",
+    "addTreatment": "Adicionar tratamento",
+    "selectTreatment": "Selecionar o Tratamento",
+    "estimatedDuration": "Duração estimada",
+    "notes": "Notas",
+    "hasNotes": "Tem notas",
+    "status": {
+      "label": "Estado",
+      "scheduled": "Programada",
+      "confirmed": "Confirmada",
+      "checked_in": "Na sala de espera",
+      "in_treatment": "Em consultório",
+      "completed": "Completação",
+      "cancelled": "Cancelada",
+      "no_show": "Não foi apresentada"
+    },
+    "scheduled": "Programada",
+    "confirmed": "Confirmada",
+    "inProgress": "Em curso",
+    "in_progress": "Em curso",
+    "completed": "Completação",
+    "cancelled": "Cancelada",
+    "noShow": "Não foi apresentada",
+    "no_show": "Não foi apresentada",
+    "transitions": {
+      "confirmed": "Marcar como confirmada",
+      "checked_in": "Marcar a chegada",
+      "in_treatment": "Passar para o consultório",
+      "completed": "Terminar a Consulta",
+      "cancelled": "Cancelar consulta",
+      "no_show": "Marcar não assistência"
+    },
+    "timer": {
+      "startsIn": "começa em {minutes} min",
+      "startsInOverdue": "atrasado {minutes} min",
+      "waiting": "esperando {minutes} min",
+      "inTreatment": "{elapsed}/{planned} min",
+      "completedAt": "terminou o {time}",
+      "cancelledAt": "cancelada",
+      "noShowAt": "não foi apresentado"
+    },
+    "confirmTransitionTitle": "Confirmar a mudança de estado",
+    "confirmCancelMessage": "O cancelamento desta consulta será salvo no histórico.",
+    "confirmNoShowMessage": "Marcar o paciente como não assistido? Será registrado no histórico.",
+    "noteLabel": "Nota (opcional)",
+    "transitionFailed": "Não foi possível mudar o estado da consulta",
+    "when": "Quando",
+    "whereWho": "Consultório e profissional",
+    "followup": {
+      "title": "Ações após o final da consulta"
+    },
+    "created": "Consulta criada",
+    "saved": "Consulta Salva",
+    "updated": "Consulta atualizada",
+    "conflict": "Este horário já está ocupado",
+    "cancel": "Cancelar consulta",
+    "markCompleted": "Marcar como atendida",
+    "markNoShow": "Não foi apresentada",
+    "dailyView": "Dia",
+    "weeklyView": "Semana",
+    "kanbanView": "Kanban",
+    "kanban": {
+      "upcoming": "Por vir",
+      "waiting": "Sala de espera",
+      "inChair": "Em consultório",
+      "done": "Terminadas",
+      "missed": "Não frequentou / Cancelada",
+      "free": "Livre",
+      "inactive": "Inativo",
+      "empty": "Sem consultas",
+      "nextIn": "Próximo às {time}",
+      "subtitleCount": "{count} consultas",
+      "subtitleEmpty": "Sem consultas",
+      "subtitleWaiting": "{count} esperando · média {avg} min",
+      "subtitleInChair": "{busy} ocupados · {free} livres"
+    },
+    "cabinetAssignment": {
+      "assignLater": "Atribuir depois",
+      "unassigned": "Sem atribuir",
+      "assign": "Atribuir o Consultório",
+      "reassign": "Reatribuir consultório",
+      "unassign": "Desasignar o Consultório",
+      "requiredForTreatment": "Atribua um consultório antes de passar para o tratamento"
+    },
+    "professionals": {
+      "strip": "Profissionais",
+      "state": {
+        "free": "Livre",
+        "in_treatment": "Em consultório",
+        "on_break": "Em pausa",
+        "off": "Fora"
+      }
+    },
+    "noProfessionals": "Não existem profissionais configurados",
+    "overlapWarning": "Foram detectadas sobreposições",
+    "overlapProfessional": "O profissional tem {count} consulta(s) neste horário",
+    "overlapCabinet": "O consultório tem {count} consulta(s) neste horário",
+    "selectDuration": "Selecionar a duração...",
+    "sendEmail": "Enviar e-mail",
+    "sendConfirmationEmail": "Enviar a confirmação",
+    "resendConfirmation": "Reenviar a confirmação",
+    "sendReminderEmail": "Enviar a Recordação",
+    "emailSent": "E-mail enviado com sucesso",
+    "automatic": "Automática",
+    "selectPatientFirst": "Selecione um paciente para ver tratamentos pendentes",
+    "noPendingTreatments": "Não existem tratamentos pendentes",
+    "createPlanFirst": "Crie um plano de tratamento para este paciente",
+    "addTreatmentFromPlan": "Adicionar tratamento do plano",
+    "selectPendingTreatment": "Selecionar tratamento pendente",
+    "emptyDay": "Não há consultas este dia",
+    "noPatient": "Sem paciente",
+    "freeSlots": {
+      "byProfessional": "Profissional",
+      "byCabinet": "Consultório",
+      "freeSuffix": "livre",
+      "freeShort": "livres",
+      "noFreeTime": "Sem espaços",
+      "tapToBook": "Tocar para reservar",
+      "tapToBookAria": "Oco livre de {duration} às {time}",
+      "nextFreeAt": "Próximo {time}",
+      "gapsAtLeast": "{count} espaço ≥ {min} min",
+      "minDuration": "Mínimo",
+      "noFreeSlots": "Não existe espaço disponível neste dia",
+      "clinicClosed": "Clínica Fechada",
+      "professionalOff": "Não disponível",
+      "onBreak": "Pausa"
+    }
+  },
+  "dashboard": {
+    "greetings": {
+      "morning": "Bom dia",
+      "afternoon": "Boa tarde",
+      "evening": "Boa noite"
+    },
+    "welcome": "Bem-vindo ao DentalPin",
+    "welcomeMessage": "Começa criando seu primeiro paciente.",
+    "quickActions": {
+      "newAppointment": "Nova Consulta",
+      "newPatient": "Novo paciente",
+      "search": "Procurar o paciente",
+      "searchPlaceholder": "Procura por nome, telefone ou e-mail"
+    },
+    "timeline": {
+      "title": "Hoje",
+      "empty": "Não há consultas programadas para hoje",
+      "now": "Agora",
+      "openSchedule": "Abrir a Agenda"
+    },
+    "todayKpi": {
+      "title": "Consultas hoje",
+      "completed": "completadas",
+      "inProgress": "em curso",
+      "upcoming": "próximas",
+      "cancelled": "canceladas",
+      "noShow": "não apresentadas",
+      "empty": "Sem consultas hoje"
+    },
+    "inClinic": {
+      "title": "Agora em clínica",
+      "inTreatment": "{n} em sala",
+      "waiting": "{n} em espera",
+      "empty": "Ninguém em clínica"
+    },
+    "unconfirmed": {
+      "title": "Por confirmar amanhã",
+      "empty": "Todas as consultas de amanhã confirmadas",
+      "confirm": "Confirmar",
+      "confirmError": "Não foi possível confirmar"
+    },
+    "overdue": {
+      "title": "Pagamentos vencidos",
+      "daysOverdue": "{n} dia vencido | {n} dias vencidos",
+      "viewAll": "Ver Todas",
+      "empty": "Sem faturas vencidas"
+    },
+    "recent": {
+      "title": "Pacientes Recentes",
+      "empty": "Não existem pacientes ainda"
+    },
+    "weekGlance": {
+      "title": "A semana em uma olhada",
+      "subtitle": "Últimos 7 dias vs 7 anteriores",
+      "appointments": "Consultas",
+      "completed": "Completação",
+      "invoiced": "Faturado",
+      "empty": "Sem dados esta semana"
+    }
+  },
+  "settings": {
+    "title": "Configuração",
+    "subtitle": "Gera os ajustes da sua clínica, equipamento e módulos.",
+    "allCategories": "Todas as categorias",
+    "categories": {
+      "general": {
+        "label": "Geral",
+        "description": "Dados da clínica, marca e fuso horário."
+      },
+      "workspace": {
+        "label": "Espaço de Trabalho",
+        "description": "Consultórios, horários e disponibilidade."
+      },
+      "people": {
+        "label": "Pessoas",
+        "description": "Usuários, papéis e convites."
+      },
+      "clinical": {
+        "label": "Clínica",
+        "description": "Faça cotação, tratamentos e modelos."
+      },
+      "billing": {
+        "label": "Faturamento e impostos",
+        "description": "Séries, IVA e cumprimento fiscal."
+      },
+      "communications": {
+        "label": "Comunicações",
+        "description": "Notificações, SMTP e modelos."
+      },
+      "integrations": {
+        "label": "Integrações",
+        "description": "Serviços externos e fornecedores."
+      },
+      "modules": {
+        "label": "Módulos",
+        "description": "Instala, atualiza e desinstala módulos."
+      },
+      "account": {
+        "label": "Conta",
+        "description": "Seu perfil, senha e idioma."
+      }
+    },
+    "search": {
+      "placeholder": "Procurar a Configuração...",
+      "empty": "Sem resultados para essa busca.",
+      "navigate": "navegar",
+      "open": "abrir"
+    },
+    "locked": {
+      "title": "Você não tem acesso a esta seção",
+      "description": "Solicita a um administrador da sua clínica que lhe conceda as permissões necessárias."
+    },
+    "emptyCategory": {
+      "title": "Sem opções disponíveis",
+      "description": "Quando forem instalados módulos compatíveis, as suas opções irão aparecer aqui."
+    },
+    "loadError": {
+      "description": "Não foi possível carregar este editor. Tente novamente em alguns segundos."
+    },
+    "comingSoon": {
+      "title": "Disponível em breve",
+      "subtitle": "Estamos trabalhando nesta seção. Enquanto isso, você pode gerenciar este recurso pela API."
+    },
+    "onboarding": {
+      "title": "Coloque a sua clínica",
+      "subtitle": "Você tem {count} passos pendentes para completar a configuração inicial.",
+      "dismiss": "Esconder",
+      "items": {
+        "clinicInfo": {
+          "label": "Completa os dados da clínica",
+          "description": "Nome, CIF/NIF e endereço aparecerão em orçamentos e faturas."
+        },
+        "cabinets": {
+          "label": "Crie pelo menos um consultório",
+          "description": "Sem consultórios não podem ser criados encontros na agenda."
+        }
+      }
+    },
+    "cabinetsDescription": "Salas ou boxes onde se atende a pacientes.",
+    "usersDescription": "Contas com acesso a esta clínica e seus papéis.",
+    "profileDescription": "Sua informação equipe nesta clínica.",
+    "clinic": "Clínica",
+    "profile": "Perfil",
+    "clinicName": "Nome da clínica",
+    "clinicInfo": "Informação da Clínica",
+    "clinicInfoDescription": "Estes dados irão aparecer em orçamentos e documentos",
+    "taxId": "CIF/NIF",
+    "legalName": "Razão social",
+    "legalNameHelp": "Nome legal da entidade para faturamento. Se o deixar vazio, o nome da clínica será usado.",
+    "street": "Endereço",
+    "city": "Cidade",
+    "postalCode": "Código Postal",
+    "country": "País",
+    "countryPlaceholder": "Selecione um país",
+    "countrySearchPlaceholder": "Procurar o país...",
+    "phone": "Telefone",
+    "timezone": "fuso- horário",
+    "timezoneHelp": "Todos os horários e consultas são interpretados nesta área.",
+    "currency": "Moeda",
+    "currencyHelp": "Moeda da clínica para orçamentos, faturas e catálogo.",
+    "editClinicInfo": "Editar a Informação",
+    "clinicUpdated": "Informação da clínica atualizada",
+    "clinicUpdateError": "Erro ao atualizar a informação",
+    "cabinets": "Consultórios",
+    "language": "Idioma",
+    "languageDescription": "Selecione seu idioma preferido",
+    "users": "Usuários da Clínica",
+    "newUser": "Novo Usuário",
+    "createUser": "Criar Usuário",
+    "editUser": "Editar Usuário",
+    "deleteUser": "Remover o Usuário",
+    "deleteUserConfirm": "Você tem certeza de que deseja remover a",
+    "deleteUserNote": "O usuário perderá acesso a esta clínica, mas sua conta não será eliminada.",
+    "noUsers": "Não existem usuários registrados",
+    "youTag": "(tú)",
+    "userActive": "Usuário ativo",
+    "userInactiveNote": "(Não pode iniciar sessão)",
+    "saveChanges": "Salvar as Alterações",
+    "noCabinets": "Não existem armários configurados",
+    "addCabinet": "Adicionar",
+    "newCabinet": "Novo Consultório",
+    "editCabinet": "Editar Consultório",
+    "deleteCabinet": "Remover o Consultório",
+    "deleteCabinetConfirm": "Você tem certeza de que deseja remover o consultório",
+    "deleteCabinetNote": "As consultas existentes neste consultório não serão afetadas.",
+    "createCabinet": "Criar um Consultório",
+    "roles": {
+      "admin": "Administrador",
+      "dentist": "Odontólogo",
+      "hygienist": "Higienista",
+      "assistant": "Auxiliar",
+      "receptionist": "Recepcionista"
+    },
+    "errors": {
+      "loadUsers": "Erro ao carregar os usuários",
+      "createUser": "Erro ao criar o usuário",
+      "updateUser": "Erro ao Atualizar o Usuário",
+      "deleteUser": "Erro ao remover o usuário",
+      "emailExists": "O e-mail já existe",
+      "userNotFound": "Usuário não encontrado",
+      "operationNotAllowed": "Operação não permitida",
+      "invalidData": "Dados incorretos"
+    },
+    "messages": {
+      "userCreated": "Usuário criado com sucesso",
+      "userUpdated": "Usuário atualizado corretamente",
+      "userDeleted": "Usuário removido da clínica"
+    },
+    "modules": {
+      "title": "Módulos",
+      "subtitle": "Instala, desinstala e atualiza os módulos da clínica.",
+      "description": "Gera quais módulos estão ativos em sua clínica.",
+      "deps": "Dependência",
+      "noDeps": "Sem dependências",
+      "state": {
+        "installed": "Instalado",
+        "uninstalled": "Não instalado",
+        "toInstall": "Pendente de instalar",
+        "toUpgrade": "Atualizar",
+        "toRemove": "Excluir",
+        "disabled": "Desativado",
+        "error": "Erro"
+      },
+      "category": {
+        "official": "Oficial",
+        "community": "Comunidade"
+      },
+      "actions": {
+        "install": "Instalar",
+        "uninstall": "Desinstalar",
+        "upgrade": "Atualizar",
+        "apply": "Aplicar as Alterações",
+        "viewDetails": "Detalhes",
+        "force": "Forçar desinstalação"
+      },
+      "confirmInstall": {
+        "title": "Instalar o {name}?",
+        "message": "O módulo será marcado para instalar e ficará ativo após a aplicação das alterações.",
+        "scheduled": "Serão também instaladas estas dependências:"
+      },
+      "confirmUninstall": {
+        "title": "Instalar o {name}?",
+        "warning": "As tabelas do módulo serão removidas. Antes será criado um backup pg dump automático para poder recuperar os dados.",
+        "forceHint": "Ignora os módulos dependentes. Use apenas se você sabe o que você faz."
+      },
+      "confirmUpgrade": {
+        "title": "Atualizar o {name}?",
+        "message": "O módulo será atualizado para a versão declarada em disco ao aplicar as alterações."
+      },
+      "confirmApply": {
+        "title": "Aplicar as Alterações",
+        "message": "O backend será reiniciado. A sessão pode ser interrompida alguns segundos enquanto as operações pendentes são processadas."
+      },
+      "pending": {
+        "banner": "Alterações pendentes:",
+        "apply": "Aplicar as Alterações"
+      },
+      "doctor": {
+        "banner": "Foram detectados problemas no sistema de módulos.",
+        "orphans": "módulos órfãos",
+        "missingDeps": "dependências faltantes",
+        "manifestErrors": "Erros de manifesto",
+        "errored": "módulos com erro"
+      },
+      "detail": {
+        "state": "Estado",
+        "category": "Categoria: Categoria",
+        "installedAt": "Instalado o",
+        "lastChange": "Última mudança",
+        "baseRevision": "Revisão Base",
+        "appliedRevision": "Revisão aplicada",
+        "manifest": "Manifest completo",
+        "errorMessage": "Mensagem de Erro",
+        "operationLog": "Log de operações",
+        "noOperations": "Sem operações registradas."
+      },
+      "restart": {
+        "inProgress": "Reiniciando o backend...",
+        "done": "Alterações aplicadas",
+        "failed": "Erro ao aplicar as alterações",
+        "timeout": "Timeout esperando o backend"
+      },
+      "toasts": {
+        "scheduled": "Operação programada. Aplica as alterações para a completar.",
+        "applied": "Alterações aplicadas corretamente."
+      }
+    },
+    "navLabel": "Categorias de ajustes",
+    "attentionRequired": "Atenção requerida"
+  },
+  "selector": {
+    "recentPatients": "Pacientes Recentes",
+    "commonTreatments": "Tratamentos frequentes",
+    "noRecentPatients": "Não existem pacientes recentes",
+    "noCommonTreatments": "Não existem tratamentos frequentes",
+    "noMatches": "Sem correspondências",
+    "typeToSearch": "Escreva para procurar..."
+  },
+  "density": {
+    "switchToCompact": "Visualização compacta",
+    "switchToComfortable": "Visualização confortável"
+  },
+  "patientSelector": {
+    "createOption": "Criar um paciente \"{query}\"",
+    "createOptionEmpty": "Criar um novo paciente",
+    "newBadge": "Novo",
+    "duplicateWarning": "Já existe {name} com este telefone",
+    "useExisting": "Usar este paciente",
+    "createForm": {
+      "title": "Novo paciente",
+      "back": "Voltar à Procura",
+      "firstName": "Nome",
+      "lastName": "Sobrenome",
+      "phone": "Telefone",
+      "phoneHint": "Você pode adicioná-lo depois no prontuário do paciente.",
+      "submit": "Criar e Selecionar",
+      "cancel": "Cancelar",
+      "errorGeneric": "Não foi possível criar o paciente. Tentar novamente."
+    }
+  },
+  "common": {
+    "default": "Predefinição",
+    "save": "Salvar",
+    "add": "Adicionar",
+    "cancel": "Cancelar",
+    "clear": "Limpar",
+    "close": "Fechar",
+    "delete": "Remover",
+    "comingSoon": "Em breve",
+    "edit": "Editar",
+    "change": "mudança | mudanças",
+    "back": "Voltar",
+    "loading": "A carregar...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "completed": "Completação",
+    "retry": "Tentar novamente",
+    "refresh": "Atualizar",
+    "hide": "Esconder",
+    "forbidden": "Acesso recusado",
+    "confirm": "Confirmar",
+    "yes": "Sim.",
+    "no": "Não",
+    "actions": "Ações",
+    "viewDetails": "Ver pormenor",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "previousYear": "Ano anterior",
+    "nextYear": "Ano seguinte",
+    "undo": "Desfazer",
+    "undone": "Desfato",
+    "added": "Adicionado",
+    "removed": "Eliminado",
+    "page": "Página {current} de {total}",
+    "noData": "Sem dados",
+    "noValue": "sem valor",
+    "noResults": "Sem resultados",
+    "search": "Procurar...",
+    "selectAll": "Todos",
+    "deselectAll": "Nenhum",
+    "all": "Todos",
+    "required": "Este campo é requerido",
+    "invalidEmail": "E-mail inválido",
+    "networkError": "Erro de Ligação",
+    "serverError": "Erro do Servidor",
+    "notFound": "Não encontrado",
+    "offline": "Sem ligação — dados podem não estar atualizados",
+    "inactive": "Inativo",
+    "name": "Nome",
+    "color": "Cor",
+    "firstName": "Nome",
+    "lastName": "Sobrenome",
+    "email": "Email",
+    "password": "Senha",
+    "passwordPlaceholder": "Mínimo 8 caracteres",
+    "role": "Rol",
+    "readOnly": "Apenas leitura",
+    "createdBy": "Criado por",
+    "date": "Data",
+    "upload": "Subir a Imagem",
+    "uploading": "A subir...",
+    "maxFileSize": "até 10 MB",
+    "days": {
+      "sunday": "Domingo",
+      "monday": "Segunda-feira",
+      "tuesday": "Martes",
+      "wednesday": "Quarta-feira",
+      "thursday": "Quinta-feira",
+      "friday": "Sexta-feira",
+      "saturday": "Sábado"
+    },
+    "now": "Agora",
+    "today": "Hoje",
+    "tomorrow": "Amanhã",
+    "yesterday": "Ontem",
+    "copied": "Copiar para a Área de Transferência",
+    "copy": "Copiar",
+    "copyFailed": "Não foi possível copiar",
+    "durationMinutes": "{value} min"
+  },
+  "cabinet": {
+    "toast": {
+      "created": "Consultório criado corretamente",
+      "updated": "Consultório atualizado corretamente",
+      "deleted": "Consultório removido corretamente",
+      "duplicateName": "Já existe um consultório com esse nome",
+      "notFound": "Consultório não encontrado",
+      "createFailed": "Erro ao criar um consultório",
+      "updateFailed": "Erro ao atualizar o consultório",
+      "deleteFailed": "Erro ao remover o consultório"
+    }
+  },
+  "professionals": {
+    "toast": {
+      "loadFailed": "Erro ao carregar profissionais"
+    }
+  },
+  "lists": {
+    "empty": {
+      "title": "Sem resultados",
+      "description": "Ajuste ou limpe os filtros para ver todos os registros."
+    },
+    "resultCount": "{shown} de {total}",
+    "filter": {
+      "title": "Filtros",
+      "more": "Filtros",
+      "moreCount": "Filtros ({count})",
+      "clear": "Limpar",
+      "apply": "Aplicar",
+      "date": "Datas",
+      "dateFrom": "Desde",
+      "dateTo": "Até",
+      "searchPlaceholder": "Procurar...",
+      "noResults": "Sem correspondências",
+      "all": "Todos"
+    },
+    "sort": {
+      "label": "Ordenar",
+      "asc": "Ascendente",
+      "desc": "Descendente"
+    },
+    "datePreset": {
+      "today": "Hoje",
+      "last7": "Últimos 7 dias",
+      "last30": "Últimos 30 dias",
+      "thisMonth": "Este mês",
+      "thisQuarter": "Trimestre",
+      "thisYear": "Ano",
+      "custom": "Personalizado"
+    },
+    "truncatedWarning": "Resultados truncados (>1000). Refina os filtros."
+  },
+  "shared": {
+    "totals": "Total",
+    "info": "Informação",
+    "moreActions": "Mais ações",
+    "criticalBanner": {
+      "dismiss": "Fechar a Aviso"
+    },
+    "collect": {
+      "amountLabel": "Valor a cobrar",
+      "methodLabel": "Método de pagamento",
+      "dateLabel": "Data de cobrança",
+      "today": "Hoje",
+      "quickFull": "Completo",
+      "optionalDetails": "Adicionar uma referência ou notas (opcional)",
+      "referenceLabel": "Referência",
+      "referencePlaceholder": "Ej. número de operação TPV",
+      "notesLabel": "Notas internas",
+      "submit": "Cobrar",
+      "cancel": "Cancelar"
+    }
+  },
+  "validation": {
+    "required": "Este campo é requerido",
+    "email": "Informe um e-mail válido",
+    "minLength": "Mínimo {min} caracteres",
+    "maxLength": "Máximo {max} caracteres",
+    "phone": "Informe um telefone válido"
+  },
+  "time": {
+    "minutes": "{n} min",
+    "hours": "{n} hora | {n} horas"
+  },
+  "calendar": {
+    "today": "Hoje",
+    "prevWeek": "Semana anterior",
+    "nextWeek": "Semana Seguinte",
+    "monday": "Segunda-feira",
+    "tuesday": "Martes",
+    "wednesday": "Quarta-feira",
+    "thursday": "Quinta-feira",
+    "friday": "Sexta-feira",
+    "saturday": "Sábado",
+    "sunday": "Domingo"
+  },
+  "catalog": {
+    "title": "Catálogo de Tratamentos",
+    "description": "Gerir os tratamentos, preços e configuração fiscal",
+    "items": "Tratamentos",
+    "categories": "Categorias",
+    "noItems": "Não existem tratamentos no catálogo",
+    "searchPlaceholder": "Procurar por código ou nome...",
+    "code": "Código",
+    "name": "Nome",
+    "category": "Categoria: Categoria",
+    "price": "Preço",
+    "defaultPrice": "Preço Base",
+    "costPrice": "Preço Custo",
+    "currency": "Moeda",
+    "vatType": "Tipo IVA",
+    "vatRate": "% IVA",
+    "duration": "Duração",
+    "system": "Sistema",
+    "newItem": "Novo Tratamento",
+    "editItem": "Editar Tratamento",
+    "deleteItem": "Remover o Tratamento",
+    "deleteItemConfirm": "Você tem certeza de que deseja remover o tratamento \"{name}\"?",
+    "deleteItemNote": "Esta ação não pode ser anulada.",
+    "pricing": "Preços",
+    "scheduling": "Programação",
+    "characteristics": "Características",
+    "scope": "Âmbito",
+    "requiresAppointment": "Requer consulta",
+    "isDiagnostic": "É diagnóstico",
+    "requiresSurfaces": "Requer superfícies",
+    "materialNotes": "Notas de materiais",
+    "materialNotesPlaceholder": "Materiais ou insumos necessários...",
+    "active": "Ativo",
+    "vatTypes": {
+      "exempt": "Exento",
+      "reduced": "Reducido",
+      "standard": "Geral"
+    },
+    "scopeTypes": {
+      "tooth": "Diente",
+      "multi_tooth": "Multi-diente",
+      "global_mouth": "Boca completa",
+      "global_arch": "Por Arcada"
+    },
+    "pricingStrategy": {
+      "label": "Estratégia de preço",
+      "help": "Como é calculado o preço do tratamento ao aplicá-lo",
+      "flat": "Plano (preço único)",
+      "per_tooth": "Por dente (× não dentes)",
+      "per_surface": "Por superfícies (tramos)",
+      "per_role": "Por papel (ponte: pilar/póntico)"
+    },
+    "surfacePrices": {
+      "title": "Preços por não de superfícies",
+      "help": "Define o preço para 1–5 superfícies. Ao selecionar superfícies no dente, é usada a parte correspondente. Tramos vazios caem para a maior parte menor ou igual.",
+      "tier": "{n} sup."
+    },
+    "sessions": {
+      "title": "Sessões (cobrança parcelada)",
+      "help": "Define as sessões em que o tratamento é executado e cobra (por exemplo, coroa: 'Toma de medidas' + 'Colocação'). A soma deve corresponder ao preço base.",
+      "label": "Nome",
+      "labelPlaceholder": "Ej. Toma medidas",
+      "price": "Valor",
+      "add": "Adicionar uma Sessão",
+      "sumStatus": "Suma {sum} € · Total {total} €"
+    },
+    "categoryCreated": "Categoria criada",
+    "categoryUpdated": "Categoria atualizada",
+    "categoryDeleted": "Categoria eliminada",
+    "categoryKeyExists": "Já existe uma categoria com esta chave",
+    "categoryCreateFailed": "Erro ao criar uma categoria",
+    "categoryUpdateFailed": "Erro ao atualizar a categoria",
+    "categoryDeleteFailed": "Erro ao remover a categoria",
+    "cannotModifySystemCategory": "Não é possível alterar uma categoria do sistema",
+    "cannotDeleteSystemCategory": "Não é possível remover uma categoria do sistema",
+    "itemCreated": "Tratamento criado",
+    "itemUpdated": "Tratamento atualizado",
+    "itemDeleted": "Tratamento eliminado",
+    "itemCodeExists": "Já existe um tratamento com este código",
+    "categoryNotFound": "Categoria não encontrada",
+    "itemCreateFailed": "Erro ao criar tratamento",
+    "itemUpdateFailed": "Erro ao atualizar o tratamento",
+    "itemDeleteFailed": "Erro ao remover o tratamento",
+    "cannotModifySystemItem": "Não é possível alterar o tratamento do sistema",
+    "cannotDeleteSystemItem": "Não é possível remover um tratamento do sistema",
+    "odontogramMapping": "Visualização no Odontograma",
+    "odontogramMappingDescription": "Associa este tratamento com um tipo de visualização do odontograma para que apareça no prontuário do paciente.",
+    "odontogramType": "Tipo de tratamento",
+    "clinicalCategory": "Categoria clínica",
+    "noOdontogramMapping": "Sem associação",
+    "odontogramMappingHint": "As características do tratamento serão automaticamente ajustadas de acordo com o tipo seleccionado.",
+    "selectCategory": "Selecionar a categoria...",
+    "selectVatType": "Selecionar o Tipo IVA...",
+    "selectScope": "Selecionar o alcance...",
+    "selectOdontogramType": "Selecionar o Tipo...",
+    "selectClinicalCategory": "Selecionar a categoria...",
+    "expandAll": "Expandir Tudo",
+    "collapseAll": "Colapsar Tudo",
+    "unnamed": "Sem Nome",
+    "activeHint": "Disponível para orçamentos e planos",
+    "tabs": {
+      "general": "Geral",
+      "pricing": "Preço",
+      "scheduling": "Agenda",
+      "clinical": "Clínica"
+    }
+  },
+  "placeholders": {
+    "selectRole": "Selecionar o Papel..."
+  },
+  "vatTypes": {
+    "title": "Taxas de IVA",
+    "description": "Gerir as taxas de IVA disponíveis para os tratamentos",
+    "name": "Nome",
+    "rate": "Percentagem",
+    "default": "Predefinição",
+    "system": "Sistema",
+    "active": "Ativo",
+    "new": "Novo Tipo de IVA",
+    "edit": "Editar o Tipo de IVA",
+    "delete": "Remover o Tipo de IVA",
+    "setAsDefault": "Definir como por omissão",
+    "showInactive": "Mostrar inativos",
+    "noItems": "Não existem taxas de IVA configuradas",
+    "namePlaceholder": "Ej: Reducido (10%)",
+    "systemNote": "As taxas de IVA do sistema só permitem alterar o estado predefinido.",
+    "deleteConfirm": "Você tem certeza de que deseja remover o tipo de IVA",
+    "deleteNote": "Os tratamentos que utilizam este tipo de IVA não serão afetados.",
+    "created": "Tipo de IVA criado",
+    "updated": "Tipo de IVA atualizado",
+    "deleted": "Taxa de IVA eliminada",
+    "loadError": "Erro ao carregar taxas de IVA",
+    "createError": "Erro ao criar o tipo de IVA",
+    "updateError": "Erro ao atualizar o tipo de IVA",
+    "deleteError": "Erro ao remover o tipo de IVA"
+  },
+  "treatmentPlans": {
+    "title": "Planos de tratamento",
+    "description": "Gerir planos de tratamento para pacientes",
+    "new": "Novo Plano",
+    "create": "Criar um Plano de Tratamento",
+    "edit": "Editar o Plano",
+    "view": "Ver Plan",
+    "delete": "Remover o Plano",
+    "noItems": "Este plano não tem nenhum tratamento",
+    "noPlans": "Este paciente não tem planos de tratamento",
+    "noPlansHint": "Marque tratamentos no odontograma e crie um plano para organizá-los",
+    "createFirst": "Criar um primeiro plano",
+    "empty": "Não existem planos de tratamento registrados",
+    "emptyAction": "Criar um primeiro plano",
+    "searchPlaceholder": "Procurar por número, paciente ou título...",
+    "planNumber": "Número",
+    "patient": "Paciente",
+    "untitled": "Sem Título",
+    "untitledPlan": "Plano sem Título",
+    "itemCount": "{count} tratamento | {count} tratamentos",
+    "treatments": "Tratamento",
+    "progress": "Progresso",
+    "pendingTreatments": "Tratamentos pendentes",
+    "completedTreatments": "Tratamentos completados",
+    "linkedBudget": "Orçamento ligado",
+    "unknownTreatment": "Tratamento desconhecido",
+    "globalTreatment": "Tratamento geral",
+    "activePlan": "Plano ativo",
+    "otherPlans": "Outros planos",
+    "viewAllPlans": "Ver histórico de planos",
+    "activate": "Ativar",
+    "generateBudget": "Gerar o orçamento",
+    "scheduleAppointment": "Programar Citar",
+    "status": {
+      "draft": "Rascunho",
+      "pending": "Pendente",
+      "active": "Ativo",
+      "completed": "Completação",
+      "closed": "Fechado",
+      "archived": "Arquivado"
+    },
+    "fields": {
+      "title": "Título",
+      "titlePlaceholder": "Ej: Reabilitação oral completa",
+      "assignedProfessional": "Profissional atribuído",
+      "selectProfessional": "Selecionar o Profissional",
+      "diagnosisNotes": "Notas de diagnóstico",
+      "diagnosisNotesPlaceholder": "Diagnóstico e observações clínicas...",
+      "internalNotes": "Notas internas",
+      "internalNotesPlaceholder": "Notas só visíveis para o equipe..."
+    },
+    "modal": {
+      "subtitle": "Organiza os tratamentos do paciente",
+      "titleHint": "Opcional - ajuda a identificar o plano",
+      "additionalNotes": "Notas adicionais",
+      "quickTip": "Depois de criar o plano, você poderá adicionar tratamentos do odontograma ou catálogo.",
+      "createButton": "Criar um Plano"
+    },
+    "actions": {
+      "activate": "Ativar o Plano",
+      "confirm": "Confirmar o Plano",
+      "complete": "Marcar Completa",
+      "generateBudget": "Gerar o orçamento",
+      "linkBudget": "Vincular o Orçamento",
+      "syncBudget": "Sincronizar o orçamento",
+      "cancelPlan": "Cancelar o Plano",
+      "reopen": "Reabrir",
+      "close": "Fechar o Plano",
+      "reactivate": "Reativar o plano",
+      "logContact": "Marcar o Contato"
+    },
+    "items": {
+      "title": "Tratamentos",
+      "add": "Adicionar um Tratamento",
+      "addSelected": "Adicionar {count} tratamento | Adicionar {count} tratamentos",
+      "remove": "Remover o tratamento",
+      "empty": "Não existem tratamentos neste plano",
+      "assignedProfessional": "Doutor alocado",
+      "assignedProfessionalAriaLabel": "Mudar o médico atribuído a este tratamento",
+      "useUsersPlanDoctor": "Usar o médico do plano",
+      "noProfessional": "Sem doutor atribuído",
+      "inactiveProfessional": "Profissional Inativo",
+      "cascadeReassign": {
+        "title": "Reatribuir os tratamentos pendentes?",
+        "body": "Você mudou o profissional do plano. {count} tratamento(s) pendente(s) estava(m) atribuído(s) a {previousName}. Deseja reatribuí-los ao novo profissional?",
+        "confirm": "Sim, reatribuir os pendentes",
+        "cancel": "Não, deixar como estão"
+      }
+    },
+    "filters": {
+      "allStatuses": "Todos os estados"
+    },
+    "confirmations": {
+      "delete": "Remover este plano de tratamento?",
+      "completeItem": "Marcar tratamento como completado?",
+      "completeItemDescription": "Esta ação não pode ser anulada.",
+      "activateTitle": "Confirmar o plano de tratamento?",
+      "activateDescription": "Ao confirmarem a geração do orçamento e a programação de consultas, você poderá continuar adicionando ou completando tratamentos depois.",
+      "unlockTitle": "Modificar o plano?",
+      "unlockIntro": "Este plano tem o orçamento {number} emitido. Para alterá-lo, o orçamento atual deve ser cancelado.",
+      "unlockConsequence1": "O orçamento {number} será cancelado e já não será válido para o paciente.",
+      "unlockConsequence2": "Você pode adicionar, editar ou remover tratamentos do plano.",
+      "unlockConsequence3": "Você terá que gerar um novo orçamento quando terminar as mudanças.",
+      "unlockConsequence4": "O orçamento cancelado é preservado no histórico de rastreabilidade.",
+      "cancelTitle": "Cancelar o plano de tratamento?",
+      "cancelDescription": "O plano será cancelado e o odontograma será removido dos tratamentos planejados que não foram realizados. O histórico do plano será preservado."
+    },
+    "messages": {
+      "created": "Plano de tratamento criado",
+      "updated": "Plano de tratamento atualizado",
+      "deleted": "Plano de tratamento eliminado",
+      "itemsAdded": "Tratamentos adicionados ao plano"
+    },
+    "itemCompleted": "Tratamento completo",
+    "budgetGenerated": "Orçamento gerado",
+    "created": "Plano de tratamento criado",
+    "updated": "Plano de tratamento atualizado",
+    "statusUpdated": "Estado do plano atualizado",
+    "deleted": "Plano de tratamento eliminado",
+    "budgetLinked": "Orçamento ligado ao plano",
+    "budgetSynced": "Orçamento Sincronizado",
+    "errors": {
+      "load": "Erro ao carregar os planos de tratamento",
+      "create": "Erro ao criar um plano de tratamento",
+      "update": "Erro ao atualizar o plano de tratamento",
+      "delete": "Erro ao remover o plano de tratamento"
+    },
+    "notes": {
+      "title": "Notas clínicas",
+      "empty": "Ainda não há notas clínicas",
+      "addNote": "Adicionar uma nota",
+      "edit": "Editar a Nota",
+      "delete": "Remover a Nota",
+      "attachments": "Anexos",
+      "author": "Autor",
+      "createdAt": "Criada",
+      "templatePicker": "Modelos",
+      "bodyPlaceholder": "Escreva a nota clínica...",
+      "saved": "Nota Salva",
+      "deleted": "Nota removida"
+    },
+    "completionNudge": {
+      "title": "Completar o tratamento",
+      "description": "Adiciona uma nota clínica com o que ocorreu nesta visita antes de o marcar como completado.",
+      "completeWithNote": "Completar com Nota",
+      "skip": "Ignorar a Nota",
+      "skipConfirm": "Concluir sem adicionar uma nota clínica?"
+    },
+    "visitNote": {
+      "title": "Nota clínica de visita",
+      "save": "Salvar a Nota",
+      "empty": "Sem nota clínica ainda",
+      "saved": "Nota Salva"
+    },
+    "clinicalNotesTab": "Notas clínicas",
+    "filterBy": {
+      "plan": "Plano",
+      "item": "Tratamento",
+      "visit": "Visita",
+      "all": "Todas"
+    },
+    "byPlan": {
+      "empty": "Este paciente não tem notas clínicas nos seus planos de tratamento",
+      "planNotesLabel": "Notas do plano",
+      "noNotesForTreatment": "Sem notas para este tratamento",
+      "noNotesForPlan": "Sem notas neste plano"
+    },
+    "noteTemplates": {
+      "endo": {
+        "singleVisit": "Endodoncia em uma sessão",
+        "multiVisit": "Endodoncia em várias sessões"
+      },
+      "perio": {
+        "scaling": "Tartrectomia / raspado"
+      },
+      "implant": {
+        "placement": "Colocação de implante"
+      },
+      "general": {
+        "followUp": "Acompanhamento geral"
+      }
+    },
+    "closureReason": {
+      "rejected_by_patient": "Rejeitado por paciente",
+      "expired": "Expirado",
+      "cancelled_by_clinic": "Cancelado pela clínica",
+      "patient_abandoned": "Paciente abandonou",
+      "other": "Outro motivo"
+    },
+    "confirmed": "Plano confirmado",
+    "reopened": "Plano reaberto",
+    "closed": "Plano fechado",
+    "reactivated": "Plano Reativado",
+    "contactLogged": "Contato registrado",
+    "modals": {
+      "confirm": {
+        "title": "Confirmar o Plano",
+        "description": "O plano passará a ser feito e será gerado um orçamento rascunho para que a recepção seja revista. Uma vez confirmado, os tratamentos ficam bloqueados.",
+        "submit": "Confirmar o Plano"
+      },
+      "reopen": {
+        "title": "Reabrir plano para editar",
+        "description": "Isso cancelará o orçamento vigente. O plano voltará a Rascunho para que você possa alterar os tratamentos.",
+        "submit": "Reabrir"
+      },
+      "close": {
+        "title": "Fechar o Plano",
+        "description": "Selecione o motivo do encerramento. Os tratamentos pendentes serão arquivados.",
+        "reasonLabel": "Motivo",
+        "noteLabel": "Nota (opcional)",
+        "submit": "Fechar o Plano"
+      },
+      "reactivate": {
+        "title": "Reativar o plano fechado",
+        "description": "Isso reativará um plano fechado em {date} pelo motivo “{reason}”. Deseja continuar?",
+        "submit": "Reativar"
+      },
+      "contactLog": {
+        "title": "Marcar o Contato",
+        "description": "Registre o acompanhamento sem alterar o status do plano.",
+        "channelLabel": "Canal",
+        "noteLabel": "Nota (opcional)",
+        "submit": "Registrar"
+      }
+    }
+  },
+  "pipeline": {
+    "title": "Bandeja de Planos",
+    "description": "Gera a pipeline comercial de tratamentos.",
+    "tabs": {
+      "por_presupuestar": "Pelo Orçamento",
+      "esperando_paciente": "Esperando paciente",
+      "sin_cita": "Sem consulta",
+      "sin_proxima_cita": "Sem próxima consulta",
+      "cerrados": "Fechados",
+      "listado": "Listado"
+    },
+    "row": {
+      "patient": "Paciente",
+      "plan": "Plano",
+      "budget": "Orçamento",
+      "items": "Tratamentos",
+      "daysIn": "{n} d em estado",
+      "nextAppt": "Próx. consulta",
+      "noNextAppt": "Sem consulta",
+      "noBudget": "Sem orçamento"
+    },
+    "actions": {
+      "open": "Abrir",
+      "send": "Enviar",
+      "remind": "Reenviar",
+      "schedule": "Agendar",
+      "scheduleNext": "Agendar a Seguinte",
+      "reactivate": "Reativar",
+      "call": "Chamar",
+      "whatsapp": "WhatsApp",
+      "markContacted": "Marcar o Contato",
+      "acceptInClinic": "Aceitar em clínica"
+    },
+    "search": "Procurar por nome ou número...",
+    "empty": "Sem filas neste tab.",
+    "loading": "A carregar..."
+  },
+  "budget": {
+    "title": "Orçamentos",
+    "description": "Gerir orçamentos de tratamento para pacientes",
+    "new": "Novo orçamento",
+    "edit": "Editar o Orçamento",
+    "view": "Ver orçamento",
+    "delete": "Remover o orçamento",
+    "duplicate": "Criar uma Nova versão",
+    "noItems": "Não há orçamentos",
+    "empty": "Não existem orçamentos registrados",
+    "emptyAction": "Criar o primeiro orçamento",
+    "linkedToPlan": "Ligado ao Plano",
+    "searchPlaceholder": "Procurar por número ou paciente...",
+    "budgetNumber": "Número",
+    "version": "Versão",
+    "treatmentPlan": "Plano de tratamento",
+    "patient": "Paciente",
+    "selectPatient": "Selecionar o paciente",
+    "selectPatientHint": "Procure e selecione o paciente deste orçamento",
+    "professional": "Profissional",
+    "validFrom": "Válido de",
+    "validUntil": "Válido até",
+    "validUntilHint": "Deixar vazio para o orçamento sem prazo de validade",
+    "noExpiry": "Sem prazo de validade",
+    "createAndAddItems": "Criar e adicionar tratamentos",
+    "subtotal": "Subtotal",
+    "totalDiscount": "Desconto total",
+    "totalTax": "IVA total",
+    "total": "Total",
+    "globalDiscount": "Desconto global",
+    "discountType": "Tipo de desconto",
+    "discountValue": "Valor do desconto",
+    "percentage": "Percentagem",
+    "absolute": "Absoluto",
+    "internalNotes": "Notas internas",
+    "internalNotesPlaceholder": "Notas só visíveis para o equipe...",
+    "patientNotes": "Notas para o paciente",
+    "patientNotesPlaceholder": "Observações visíveis no orçamento...",
+    "status": {
+      "title": "Estado",
+      "draft": "Rascunho",
+      "sent": "Enviado",
+      "partially_accepted": "Aceitado parcialmente",
+      "accepted": "Aceitado",
+      "in_progress": "Em progresso",
+      "completed": "Completação",
+      "invoiced": "Faturado",
+      "rejected": "Rejeita",
+      "expired": "Expirado",
+      "cancelled": "Cancelado"
+    },
+    "itemStatus": {
+      "pending": "Pendente",
+      "accepted": "Aceitado",
+      "rejected": "Rejeita",
+      "in_progress": "Em progresso",
+      "completed": "Completação"
+    },
+    "actions": {
+      "send": "Enviar para o paciente",
+      "accept": "Aceitar o orçamento",
+      "acceptPartial": "Aceitar Seleccionados",
+      "reject": "Rejeitar",
+      "cancel": "Cancelar o orçamento",
+      "duplicate": "Criar uma Nova versão",
+      "downloadPdf": "Baixar PDF",
+      "previewPdf": "Pré-visualização do PDF",
+      "startTreatment": "Iniciar o tratamento",
+      "completeTreatment": "Completar o tratamento",
+      "renegotiate": "Renegociar",
+      "acceptInClinic": "Aceitar em clínica",
+      "resend": "Reenviar",
+      "sendReminder": "Enviar a Recordação",
+      "setPublicCode": "Definir o Código",
+      "unlockPublic": "Desbloquear o acesso"
+    },
+    "items": {
+      "title": "Tratamentos",
+      "add": "Adicionar um Tratamento",
+      "remove": "Remover o tratamento",
+      "edit": "Editar o Tratamento",
+      "empty": "Não há tratamentos neste orçamento",
+      "singular": "tratamento",
+      "plural": "Tratamento",
+      "addFromCatalog": "Adicionar ao catálogo",
+      "addFromOdontogram": "Adicionar do odontograma",
+      "treatment": "Tratamento",
+      "searchCatalog": "Procurar no catálogo de tratamentos...",
+      "unitPrice": "Preço unitário",
+      "quantity": "Quantidade",
+      "discount": "Desconto",
+      "lineTotal": "Total linha",
+      "tooth": "Diente",
+      "toothNumber": "Número de dente",
+      "toothNumberPlaceholder": "Ej: 11, 21, 36...",
+      "surfaces": "Superfícies",
+      "notes": "Notas",
+      "notesPlaceholder": "Observações sobre este tratamento..."
+    },
+    "signature": {
+      "title": "Assinatura digital",
+      "viewAction": "Ver Assinatura",
+      "signedBy": "Assinado por",
+      "signedAt": "Assinado o",
+      "methodLabel": "Método",
+      "relationshipLabel": "Relação",
+      "documentHash": "Hash do documento (SHA-256)",
+      "hashHint": "Hash {short} — vincula a assinatura a este PDF exato. Qualquer alteração invalidaria a assinatura.",
+      "downloadSignedPdf": "Baixar PDF assinado",
+      "downloadError": "Não foi possível baixar o PDF assinado.",
+      "notSigned": "Ainda não foi capturada assinatura para este orçamento.",
+      "method": {
+        "drawn": "Assinatura manuscrita",
+        "clickAccept": "Aceitação com um clique",
+        "external": "Fornecedor externo"
+      },
+      "email": "Email",
+      "relationship": "Relação com o paciente",
+      "patient": "Paciente",
+      "guardian": "Tutor legal",
+      "representative": "Representante",
+      "accept": "Aceito os termos do orçamento",
+      "signHere": "Assinatura aqui",
+      "clear": "Limpar a Assinatura"
+    },
+    "history": {
+      "title": "Histórico de Alterações",
+      "noChanges": "Não existem alterações registradas",
+      "actions": {
+        "created": "Orçamento criado",
+        "updated": "Orçamento atualizado",
+        "status_changed": "Estado alterado",
+        "item_added": "Tratamento adicionado",
+        "item_removed": "Tratamento eliminado",
+        "signed": "Orçamento assinado",
+        "sent": "Orçamento enviado",
+        "duplicated": "Nova versão criada",
+        "deleted": "Orçamento eliminado",
+        "item_treatment_started": "Tratamento iniciado",
+        "item_treatment_completed": "Tratamento completo"
+      }
+    },
+    "versions": {
+      "title": "Versões",
+      "current": "Atual",
+      "viewVersion": "Ver versão"
+    },
+    "confirmations": {
+      "send": "Enviar orçamento para o paciente?",
+      "sendDescription": "O orçamento será marcado como enviado.",
+      "reject": "Rejeitar o orçamento?",
+      "rejectDescription": "Esta ação não pode ser anulada.",
+      "cancel": "Cancelar orçamento?",
+      "cancelDescription": "Esta ação não pode ser anulada.",
+      "delete": "Remover o orçamento?",
+      "deleteDescription": "Esta ação não pode ser anulada."
+    },
+    "send": {
+      "description": "Você pode enviar o orçamento por e-mail ou marcar como enviado manualmente (impresso ou entregue em mão).",
+      "sendByEmail": "Enviar por e-mail",
+      "willSendTo": "É enviado para",
+      "noPatientEmail": "O paciente não tem e-mail registrado",
+      "customMessage": "Mensagem Personalizada (opcional)",
+      "customMessagePlaceholder": "Adiciona uma mensagem para o paciente...",
+      "manualNote": "O orçamento será marcado como enviado sem enviar nenhum e-mail.",
+      "sendEmail": "Enviar e-mail",
+      "markAsSent": "Marcar como enviado"
+    },
+    "messages": {
+      "created": "Orçamento criado",
+      "updated": "Orçamento atualizado",
+      "deleted": "Orçamento eliminado",
+      "sent": "Orçamento enviado",
+      "sentByEmail": "Orçamento enviado por email",
+      "sentManually": "Orçamento marcado como enviado",
+      "accepted": "Orçamento aceito",
+      "rejected": "Orçamento rejeitado",
+      "cancelled": "Orçamento cancelado",
+      "duplicated": "Nova versão criada",
+      "itemAdded": "Tratamento adicionado",
+      "itemUpdated": "Tratamento atualizado",
+      "itemRemoved": "Tratamento eliminado",
+      "treatmentStarted": "Tratamento iniciado",
+      "treatmentCompleted": "Tratamento completo"
+    },
+    "errors": {
+      "load": "Erro ao carregar orçamentos",
+      "create": "Erro ao criar orçamento",
+      "update": "Erro ao atualizar o orçamento",
+      "delete": "Erro ao remover o orçamento",
+      "send": "Erro ao enviar orçamento",
+      "accept": "Erro ao aceitar o orçamento",
+      "reject": "Erro ao rejeitar o orçamento",
+      "notFound": "Orçamento não encontrado",
+      "onlyDraft": "Só podem ser editados orçamentos em rascunho"
+    },
+    "filters": {
+      "allStatuses": "Todos os estados",
+      "status": "Estado",
+      "paymentStatus": "Cobrança",
+      "professional": "Profissional",
+      "validity": "Vencimento",
+      "validityValid": "Vigente",
+      "validityExpiringSoon": "Vence em 7 dias",
+      "validityExpired": "Vencido",
+      "dateFrom": "Desde",
+      "dateTo": "Até",
+      "showExpired": "Mostrar os Expirados",
+      "advanced": "Filtros Avançados",
+      "clear": "Limpar os Filtros"
+    },
+    "sortFields": {
+      "createdAt": "Criação",
+      "validUntil": "Vencimento",
+      "total": "Valor",
+      "status": "Estado",
+      "budgetNumber": "Número"
+    },
+    "validity": {
+      "expired": "Vencido",
+      "expiresIn": "Vence em {days}d"
+    },
+    "pdf": {
+      "generating": "A gerar PDF...",
+      "downloadError": "Erro ao transferir PDF"
+    },
+    "modals": {
+      "renegotiate": {
+        "title": "Renegociar o orçamento",
+        "description": "Isso cancelará o orçamento atual e reabrirá o plano como Rascunho para que você possa ajustar os tratamentos.",
+        "submit": "Renegociar"
+      },
+      "acceptInClinic": {
+        "title": "Aceitar orçamento em clínica",
+        "description": "Captura a conformidade do paciente. Você pode recolher uma assinatura manuscrita no tablet (opcional).",
+        "signerLabel": "Nome completo do assinante",
+        "captureSignature": "Capturar a Assinatura",
+        "submit": "Marcar como aceitado"
+      },
+      "setPublicCode": {
+        "title": "Definir o Código de Acesso",
+        "description": "Este paciente não tem telefone ou data de nascimento no seu prontuário. Define um código de 4-6 algarismos e conte- o com o paciente verbalmente. NÃO inclua o código no e-mail.",
+        "codeLabel": "Código (4-6 algarismos)",
+        "submit": "Salvar o Código"
+      }
+    },
+    "publicLink": {
+      "action": "Partilha de Ligações",
+      "title": "Ligação para o paciente",
+      "help": "Copie este link e compartilhe-o com o paciente pelo WhatsApp, SMS ou e-mail. Solicitaremos um dado de verificação antes de exibir o orçamento.",
+      "copy": "Copiar a Ligação",
+      "copied": "Copiado!",
+      "whatsapp": "Enviar pelo WhatsApp",
+      "whatsappNoPhone": "O paciente não tem telefone em sua ficha",
+      "whatsappGreeting": "Olá {name}, aqui você tem o seu orçamento:",
+      "whatsappGreetingFallback": "Olá, aqui você tem o seu orçamento:",
+      "preview": "Pré-visualização",
+      "statusSent": "Enviado",
+      "statusAccepted": "Aceitado",
+      "statusRejected": "Rejeita",
+      "statusExpired": "Expirado"
+    },
+    "public": {
+      "title": "O seu orçamento",
+      "intro": "{clinic} enviou-lhe este orçamento. Verifique os tratamentos e escolha uma opção.",
+      "greeting": "Olá, {name}",
+      "subtitle": "O seu plano de tratamento personalizado",
+      "budgetNumber": "Orçamento",
+      "issuedOn": "Emitido o {date}",
+      "items": "Tratamentos incluídos",
+      "tooth": "Dente {number}",
+      "subtotal": "Subtotal",
+      "discount": "Desconto",
+      "tax": "IVA",
+      "total": "Total a pagar",
+      "validUntil": "Válido até {date}",
+      "trustSecure": "Ligação segura",
+      "trustEncrypted": "Dados encriptados",
+      "trustSignature": "Assinatura com validade legal",
+      "needHelp": "Precisa de ajuda? Entre em contato com a clínica",
+      "noteFromClinic": "Mensagem da clínica",
+      "callClinic": "Chamar a clínica",
+      "emailClinic": "Enviar e-mail",
+      "cta_accept": "Aceitar e assinar",
+      "cta_reject": "Não me interessa",
+      "expired": "Este orçamento expirou. Entre em contato com a clínica.",
+      "locked": "Acesso bloqueado por excesso de tentativas. Entre em contato com a clínica.",
+      "already_accepted": "Você já aceitou este orçamento. A clínica entrará em contato para agendar sua primeira consulta.",
+      "already_rejected": "Você recusou este orçamento. Se mudar de ideia, entre em contato com a clínica.",
+      "download": {
+        "signedPdf": "Baixar PDF assinado",
+        "notSigned": "Este orçamento ainda não tem assinatura associada.",
+        "error": "Não foi possível obter o PDF. Tente novamente.",
+        "reauthIntro": "Por segurança, volte a verificar sua identidade para baixar o PDF assinado."
+      },
+      "verify": {
+        "title": "Verifica a sua identidade",
+        "intro": "Para proteger a sua informação, confirma um dado antes de ver o seu orçamento.",
+        "phone_last4_label": "Últimos 4 dígitos do seu telefone",
+        "dob_label": "Sua data de nascimento",
+        "manual_code_label": "Código que lhe deu a clínica",
+        "submit": "Continuar",
+        "invalid": "Não está errado. Tente novamente.",
+        "locked": "Acesso bloqueado por excesso de tentativas. Entre em contato com a clínica.",
+        "rate_limited": "Muitas tentativas. Espere 15 minutos."
+      },
+      "accept": {
+        "title": "Aceitar e assinar",
+        "signerLabel": "Seu nome completo",
+        "signatureLabel": "Assinatura aqui (opcional)",
+        "signatureClear": "Limpar",
+        "consent": "Confirmo que aceito este orçamento e autorizo o tratamento descrito.",
+        "submit": "Confirmar a aceitação",
+        "success": "Pronto! A clínica entrará em contato para agendar sua primeira consulta."
+      },
+      "reject": {
+        "title": "Não me interessa",
+        "intro": "Conte por que você decidiu não aceitar este orçamento.",
+        "reasonLabel": "Motivo",
+        "noteLabel": "Comentário (opcional)",
+        "submit": "Confirmar a rejeição",
+        "success": "A clínica foi avisada.",
+        "reasons": {
+          "price": "Preço",
+          "time": "Falta de tempo",
+          "second_opinion": "Segunda opinião",
+          "other": "Outro motivo"
+        }
+      }
+    },
+    "settings": {
+      "title": "Configuração dos Orçamentos",
+      "description": "Configura o prazo de validade, as chamadas de atenção e a verificação do link público.",
+      "cards": {
+        "expiry": {
+          "title": "Validade e encerramento automático",
+          "description": "Define quantos dias vale um orçamento antes de expirar e quando fechar automaticamente os planos."
+        },
+        "reminders": {
+          "title": "Lembretes automáticos",
+          "description": "Ative os lembretes aos 7 e 14 dias sem resposta do paciente."
+        },
+        "publicLink": {
+          "title": "Link público e verificação",
+          "description": "Configura a proteção do link do orçamento que vê o paciente."
+        }
+      },
+      "expiry": {
+        "validityDays": "Dias de validade do orçamento",
+        "validityHelp": "Após este número de dias sem resposta o orçamento passa a Expirado (intervalo 7-180).",
+        "autoCloseDays": "Dias para autocerrar o plano",
+        "autoCloseHelp": "Após este número de dias com orçamento expirado e sem ação, o plano passa a Encerrado (intervalo 7-180).",
+        "save": "Salvar"
+      },
+      "reminders": {
+        "enabled": "Enviar lembretes automáticos para os 7 e 14 dias",
+        "enabledHelp": "Quando ativo, o sistema envia um e-mail lembrando o paciente sobre o orçamento pendente. Se estiver desativado, a equipe fará o acompanhamento manualmente.",
+        "save": "Salvar"
+      },
+      "publicLink": {
+        "authDisabled": "Desactivar a verificação do link público",
+        "authDisabledHelp": "Quando estiver ativo, o paciente pode ver o orçamento apenas com o link (sem pedir telefone ou data de nascimento).",
+        "save": "Salvar"
+      },
+      "saved": "Configuração Salva"
+    }
+  },
+  "invoice": {
+    "title": "Faturas",
+    "description": "Gerir faturas e pagamentos de pacientes",
+    "createFromBudget": "Criar a fatura do orçamento",
+    "new": "Nova fatura",
+    "edit": "Editar a fatura",
+    "view": "Ver fatura",
+    "delete": "Remover a fatura",
+    "noItems": "Não há faturas",
+    "empty": "Não existem faturas registradas",
+    "emptyAction": "Criar a primeira fatura",
+    "searchPlaceholder": "Procurar por número ou paciente...",
+    "notFound": "Fatura não encontrada",
+    "draftNoNumber": "Rascunho",
+    "details": "Detalhes",
+    "invoiceNumber": "Número",
+    "patient": "Paciente",
+    "searchPatient": "Procurar o paciente",
+    "searchPatientPlaceholder": "Nome, sobrenomes ou e-mail...",
+    "professional": "Profissional",
+    "billingData": "Dados de faturamento",
+    "billingName": "Nome/Razão social",
+    "taxId": "NIF/CIF",
+    "billingEmail": "Email de faturamento",
+    "billingAddress": "Endereço de faturamento",
+    "billingDataComplete": "Dados completos",
+    "billingDataIncomplete": "Faltam dados",
+    "billingDataIncompleteHint": "O paciente não tem todos os dados de faturamento.",
+    "editPatientBilling": "Editar os Dados do paciente",
+    "fromPatient": "Dados do paciente",
+    "editInPatient": "Editar no Resumo",
+    "billingFromPatientHint": "Esses dados provêm da ficha do paciente. Para modificá-los, edite os dados de faturamento do paciente.",
+    "paymentTerms": "Condições de pagamento",
+    "linkedToBudget": "Ligação ao orçamento",
+    "selectPatient": "Selecionar o paciente",
+    "noBillingData": "Sem dados de faturamento",
+    "street": "Endereço",
+    "city": "Cidade",
+    "postalCode": "Código Postal",
+    "province": "Província",
+    "country": "País",
+    "linkedBudget": "Orçamento ligado",
+    "creditNoteFor": "Retificativa de",
+    "issueDate": "Data de emissão",
+    "dueDate": "Data de vencimento",
+    "paymentTermDays": "Prazo de pagamento (dias)",
+    "subtotal": "Subtotal",
+    "discount": "Desconto",
+    "tax": "IVA",
+    "total": "Total",
+    "paid": "Pagado",
+    "balance": "Pendente",
+    "balanceDue": "Saldo pendente",
+    "overdue": "Vencida",
+    "overdueDays": "Vencida {n}d",
+    "info": {
+      "issueDate": "Data de emissão",
+      "dueDate": "Vencimento",
+      "issuedBy": "Emitida por",
+      "createdBy": "Criado por",
+      "createdAt": "Criada",
+      "budget": "Orçamento",
+      "creditNoteFor": "Retificativa de"
+    },
+    "criticalBanner": {
+      "aeatRejected": {
+        "title": "AEAT rejeitou esta fatura",
+        "cta": "Corregir e Reenviar"
+      },
+      "billingIncomplete": {
+        "title": "Dados de faturamento incompletos",
+        "cta": "Completar os Dados"
+      }
+    },
+    "collect": {
+      "title": "Cobrar fatura",
+      "submit": "Cobrar",
+      "noteAppliedToInvoice": "São imputadas à fatura.",
+      "notePendingAfter": "Ficar pendente",
+      "noteFullySettled": "A fatura completa é cobrada. É saldada.",
+      "noteToInvoice": "São imputadas à fatura e",
+      "noteExcessToOnAccount": "Restam a conta do paciente.",
+      "noteInvoiceSettled": "A fatura já está cobrada.",
+      "noteToOnAccount": "O paciente deve ser inserido."
+    },
+    "tooth": "Diente",
+    "vat": "IVA",
+    "items": "Linhas de fatura",
+    "addItem": "Adicionar uma Linha",
+    "editItem": "Editar a Linha",
+    "selectTreatment": "Tratamento",
+    "searchCatalog": "Procurar o tratamento no catálogo...",
+    "itemDescription": "Descrição",
+    "itemPrice": "Preço",
+    "itemQuantity": "Quantidade",
+    "selectVatType": "Selecionar o Tipo IVA...",
+    "notes": "Notas",
+    "publicNotes": "Notas públicas",
+    "publicNotesPlaceholder": "Observações que aparecerão na fatura...",
+    "internalNotes": "Notas internas",
+    "internalNotesPlaceholder": "Notas só visíveis para o equipe...",
+    "summary": "Resumo",
+    "createDraft": "Criar um rascunho",
+    "fromBudget": "Criar a partir do orçamento",
+    "selectItems": "Selecionar os tratamentos",
+    "selectItemsHint": "Selecione os tratamentos do orçamento que deseja facturar",
+    "quantityToInvoice": "Quantidade a facturar",
+    "availableQuantity": "Disponível",
+    "alreadyInvoiced": "Já faturado",
+    "remaining": "Pendente",
+    "noItemsAvailable": "Não existem tratamentos disponíveis para faturar",
+    "allItemsInvoiced": "Todos os tratamentos estão faturados",
+    "status": {
+      "draft": "Rascunho",
+      "issued": "Emitida",
+      "partial": "Pagamento parcial",
+      "paid": "Pagada",
+      "cancelled": "Anulada",
+      "voided": "Anulada"
+    },
+    "actions": {
+      "issue": "Emitir a fatura",
+      "void": "Anular",
+      "recordPayment": "Registrar o pagamento",
+      "createCreditNote": "Criar uma retificativa",
+      "downloadPdf": "Baixar PDF",
+      "previewPdf": "Pré-visualização do PDF",
+      "sendEmail": "Enviar por e-mail"
+    },
+    "recordPayment": "Registrar o pagamento",
+    "paymentAmount": "Valor",
+    "paymentMethod": "Método de pagamento",
+    "paymentDate": "Data de pagamento",
+    "paymentReference": "Referência",
+    "paymentReferencePlaceholder": "Não transacção, recebo...",
+    "paymentNotes": "Notas do pagamento",
+    "paymentVoided": "Pagamento anulado",
+    "createCreditNote": "Criar uma retificativa",
+    "creditNoteReason": "Motivo de rectificação",
+    "creditNoteReasonPlaceholder": "Descreva o motivo da retificativa...",
+    "creditNoteInfo": "Será criada uma nota de crédito no valor total da fatura.",
+    "payments": {
+      "title": "Pagamentos",
+      "add": "Registrar o pagamento",
+      "void": "Anular Pagamento",
+      "voidReason": "Motivo de anulação",
+      "voidReasonPlaceholder": "Indica o motivo de anulação do pagamento...",
+      "noPayments": "Não existem pagamentos registrados",
+      "amount": "Valor",
+      "method": "Método de pagamento",
+      "date": "Data",
+      "reference": "Referência",
+      "referencePlaceholder": "Não transacção, recebo...",
+      "notes": "Notas",
+      "notesPlaceholder": "Observações sobre o pagamento...",
+      "voided": "Anulado",
+      "voidedAt": "Anulado",
+      "voidedBy": "Anulado por",
+      "methods": {
+        "cash": "Efectivo",
+        "card": "Cartão",
+        "bank_transfer": "Transferência",
+        "direct_debit": "Domiciliação",
+        "insurance": "Aseguradora",
+        "other": "Outro"
+      }
+    },
+    "creditNote": {
+      "title": "Nota de crédito",
+      "create": "Criar uma retificativa",
+      "reason": "Motivo de rectificação",
+      "reasonPlaceholder": "Descreva o motivo da retificativa...",
+      "partial": "Retificativa parcial",
+      "complete": "Retificativa completa",
+      "selectItems": "Selecionar as linhas a rectificar",
+      "originalInvoice": "Fatura Original"
+    },
+    "history": {
+      "title": "Histórico de Alterações",
+      "noChanges": "Não existem alterações registradas",
+      "actions": {
+        "created": "Fatura criada",
+        "updated": "Fatura atualizada",
+        "issued": "Fatura emitida",
+        "voided": "Fatura anulada",
+        "payment_recorded": "Pagamento registrado",
+        "payment_voided": "Pagamento anulado",
+        "credit_note_created": "Retificativa criada"
+      }
+    },
+    "prompts": {
+      "voidPaymentReason": "Informe o motivo de anulação do pagamento"
+    },
+    "confirmations": {
+      "issue": "Emitir fatura?",
+      "issueDescription": "Uma vez emitida, a fatura não pode ser alterada.",
+      "void": "Anular fatura?",
+      "voidDescription": "Esta ação não pode ser anulada.",
+      "delete": "Excluir a fatura?",
+      "deleteDescription": "Esta ação não pode ser anulada.",
+      "voidPayment": "Anular pagamento?",
+      "voidPaymentDescription": "O saldo pendente será atualizado automaticamente."
+    },
+    "messages": {
+      "created": "Fatura criada",
+      "updated": "Fatura atualizada",
+      "deleted": "Fatura Remoda",
+      "issued": "Fatura emitida",
+      "voided": "Fatura anulada",
+      "paymentRecorded": "Pagamento registrado",
+      "paymentVoided": "Pagamento anulado",
+      "creditNoteCreated": "Retificativa criada",
+      "itemAdded": "Tratamento adicionado",
+      "itemUpdated": "Tratamento atualizado",
+      "sentByEmail": "Fatura enviada por e-mail",
+      "sentManually": "Fatura marcada como enviada"
+    },
+    "send": {
+      "title": "Enviar a fatura",
+      "description": "Você pode enviar a fatura por e-mail ou marcar como enviada manualmente (impressa ou entregue em mão).",
+      "sendByEmail": "Enviar por e-mail",
+      "willSendTo": "É enviado para",
+      "noPatientEmail": "O paciente não tem e-mail registrado",
+      "customMessage": "Mensagem Personalizada (opcional)",
+      "customMessagePlaceholder": "Adiciona uma mensagem para o paciente...",
+      "manualNote": "A fatura será marcada como enviada sem enviar nenhum e-mail.",
+      "sendEmail": "Enviar e-mail",
+      "markAsSent": "Marcar como enviada"
+    },
+    "errors": {
+      "load": "Erro ao carregar as faturas",
+      "create": "Erro ao criar a fatura",
+      "update": "Erro ao atualizar a fatura",
+      "delete": "Erro ao remover a fatura",
+      "issue": "Erro ao emitir a fatura",
+      "void": "Erro ao anular a fatura",
+      "recordPayment": "Erro ao registrar o pagamento",
+      "voidPayment": "Erro ao anular o pagamento",
+      "createCreditNote": "Erro ao criar uma retificativa",
+      "send": "Erro ao enviar a fatura",
+      "creditNoteReasonRequired": "O motivo da retificativa é obrigatório",
+      "notFound": "Fatura não encontrada",
+      "canOnlyDeleteDraft": "Só podem ser removidas faturas em rascunho",
+      "patientRequired": "Deve selecionar um paciente",
+      "itemsRequired": "Deve adicionar pelo menos uma linha",
+      "itemRequired": "Descrição e preço são obrigatórios",
+      "selectCatalogItem": "Deve selecionar um tratamento do catálogo",
+      "cannotEdit": "Apenas as faturas podem ser editadas em rascunho",
+      "billingIncomplete": "A fatura não pode ser emitida porque os dados de faturamento estão incompletos. Preencha os dados do paciente para continuar."
+    },
+    "newItemsPending": "Há novos itens pendentes de salvamento",
+    "filters": {
+      "allStatuses": "Estado",
+      "overdueOnly": "Vencidas",
+      "dateFrom": "Desde",
+      "dateTo": "Até"
+    },
+    "sortFields": {
+      "created": "Criação",
+      "issueDate": "Emissão",
+      "dueDate": "Vencimento",
+      "total": "Valor"
+    },
+    "overdueByDays": "Vencida {days}d",
+    "pdf": {
+      "generating": "A gerar PDF...",
+      "downloadError": "Erro ao transferir PDF"
+    },
+    "settings": {
+      "title": "Configuração da faturamento",
+      "description": "Configura os dados de faturamento da clínica",
+      "paymentTermDays": "Prazo de pagamento por defeito (dias)",
+      "footerText": "Texto legal do pé",
+      "footerTextPlaceholder": "Condições de pagamento, texto legal...",
+      "bankAccount": "Dados bancários",
+      "bankAccountPlaceholder": "IBAN, titular da conta..."
+    },
+    "series": {
+      "title": "Séries de numeração",
+      "prefix": "Prefixo",
+      "type": "Tipo",
+      "currentNumber": "Número atual",
+      "resetYearly": "Reinício anual",
+      "default": "Predefinida",
+      "types": {
+        "invoice": "Fatura",
+        "credit_note": "Retificativa"
+      }
+    },
+    "reports": {
+      "title": "Relatórios de faturamento",
+      "summary": "Resumo",
+      "overdue": "Faturas vencidas",
+      "overdueInvoices": "Faturas vencidas",
+      "byPaymentMethod": "Por método de pagamento",
+      "byProfessional": "Por profissional",
+      "vatSummary": "Desagregação IVA",
+      "gaps": "Ocos em numeração",
+      "period": "Período",
+      "from": "Desde",
+      "to": "Até",
+      "refresh": "Atualizar",
+      "totalInvoiced": "Total faturado",
+      "totalCollected": "Total cobrado",
+      "totalPaid": "Total cobrado",
+      "totalPending": "Total pendente",
+      "pending": "Recusa de cobrança",
+      "invoices": "faturas",
+      "paid": "pagadas",
+      "payments": "Pagamentos",
+      "noGaps": "Não há espaço na numeração",
+      "gapsFound": "Foram encontrados {count} espaço(s) na numeração",
+      "gapsDetected": "Oscos detectados em numeração",
+      "missingNumbers": "Números faltantes:",
+      "noData": "Sem dados para o período seleccionado",
+      "noOverdue": "Não há faturas vencidas",
+      "daysOverdue": "dias de atraso",
+      "vatType": "Tipo IVA",
+      "base": "Base",
+      "tax": "Quota",
+      "thisMonth": "Este mês",
+      "thisQuarter": "Este trimestre",
+      "thisYear": "Este ano",
+      "lastMonth": "Mês anterior",
+      "lastQuarter": "Trimestre anterior",
+      "lastYear": "Ano anterior"
+    }
+  },
+  "reports": {
+    "title": "Relatórios",
+    "subtitle": "Análise e estatísticas da clínica",
+    "viewReports": "Ver relatórios",
+    "noAccess": "Você não tem acesso a nenhum relatório",
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "A sua clínica de uma olhada",
+      "period": "Período",
+      "snapshotBadge": "Hoje",
+      "snapshotTooltip": "Não afetado pelo intervalo de datas",
+      "vsPrev": "vs. período anterior",
+      "empty": {
+        "noData": "Sem dados neste período"
+      },
+      "drilldown": {
+        "title": "Ver pormenor",
+        "payments": "Cobranças"
+      },
+      "kpi": {
+        "cashCollected": "Caixa cobrada",
+        "cashCollectedHint": "{count} cobranças",
+        "patientAdvance": "Saido a favor",
+        "patientAdvanceHint": "Anticipos pendentes de aplicar",
+        "production": "Produção",
+        "productionHint": "{count} tratamentos",
+        "byMethod": "Por forma de pagamento",
+        "methodCount": "{count} cobranças",
+        "total": "Total",
+        "newPatients": "Pacientes Novos",
+        "newPatientsHint": "{rate}% do total de consultas",
+        "appointmentFunnel": "Taxa de não-show",
+        "funnelHint": "{completed}% completadas",
+        "avgCollectedTicket": "Ticket médio cobrado",
+        "avgTicketHint": "Sobre {count} cobranças",
+        "aging": "Contas a cobrar"
+      },
+      "charts": {
+        "cashOverTime": "Cobranças no período",
+        "productionByDoctor": "Produção por doutor",
+        "refunded": "Devoluções"
+      },
+      "production": {
+        "unassigned": "Sem doutor atribuído",
+        "others": "Outros",
+        "treatmentCount": "{count} tratamentos"
+      },
+      "aging": {
+        "bucket0_30": "0-30 dias",
+        "bucket31_60": "31- 60 dias",
+        "bucket61_90": "61- 90 dias",
+        "bucket90plus": "Mais de 90 dias",
+        "empty": "Não há contas a cobrar",
+        "patientCount": "{count} pacientes"
+      }
+    },
+    "billing": {
+      "title": "Faturamento",
+      "description": "Receitas, pagamentos, IVA e faturas vencidas",
+      "summary": "Resumo",
+      "overdue": "Faturas vencidas",
+      "overdueInvoices": "Faturas vencidas",
+      "byPaymentMethod": "Por método de pagamento",
+      "byProfessional": "Por profissional",
+      "vatSummary": "Desagregação IVA",
+      "gaps": "Ocos em numeração",
+      "period": "Período",
+      "from": "Desde",
+      "to": "Até",
+      "refresh": "Atualizar",
+      "totalInvoiced": "Total faturado",
+      "totalCollected": "Total cobrado",
+      "pending": "Recusa de cobrança",
+      "invoices": "faturas",
+      "paid": "pagadas",
+      "payments": "Pagamentos",
+      "gapsDetected": "Oscos detectados em numeração",
+      "missingNumbers": "Números faltantes:",
+      "noData": "Sem dados para o período seleccionado",
+      "noOverdue": "Não há faturas vencidas",
+      "daysOverdue": "dias de atraso",
+      "vatType": "Tipo IVA",
+      "base": "Base",
+      "tax": "Quota",
+      "thisMonth": "Este mês",
+      "thisQuarter": "Este trimestre",
+      "thisYear": "Este ano",
+      "lastMonth": "Mês anterior",
+      "lastQuarter": "Trimestre anterior",
+      "lastYear": "Ano anterior"
+    },
+    "budgets": {
+      "title": "Orçamentos",
+      "description": "Taxas de aceitação, análise por profissional e tratamentos",
+      "comingSoonDescription": "Os relatórios de orçamentos estarão disponíveis em breve. Você poderá analisar taxas de aceitação, orçamentos por profissional e tratamentos mais solicitados.",
+      "features": {
+        "acceptanceRate": "Taxa de aceitação",
+        "acceptanceRateDesc": "Percentagem de orçamentos aceites vs rejeitados",
+        "byProfessional": "Por profissional",
+        "byProfessionalDesc": "Orçamentos criados por cada profissional",
+        "byTreatment": "Por tratamento",
+        "byTreatmentDesc": "Tratamentos mais presumíveis",
+        "averageValue": "Valor médio",
+        "averageValueDesc": "Valor médio dos orçamentos"
+      },
+      "labels": {
+        "totalCreated": "Total criado",
+        "accepted": "Aceitados",
+        "rejected": "rejeitados",
+        "pending": "Pendente",
+        "completed": "Completação",
+        "acceptanceRate": "Taxa de aceitação",
+        "averageValue": "Valor médio",
+        "byStatus": "Por Estado",
+        "topTreatments": "Tratamentos mais presumíveis",
+        "treatment": "Tratamento",
+        "occurrences": "Aparições",
+        "quantity": "Quantidade"
+      }
+    },
+    "scheduling": {
+      "title": "Agenda",
+      "description": "Primeiras visitas, horas trabalhadas e ocupação",
+      "comingSoonDescription": "Os relatórios de agenda estarão disponíveis em breve. Você poderá analisar as primeiras visitas, horas por profissional e taxas de cancelamento.",
+      "features": {
+        "firstVisits": "Primeiras visitas",
+        "firstVisitsDesc": "Novos pacientes por período",
+        "hoursWorked": "Horas trabalhadas",
+        "hoursWorkedDesc": "Tempo por profissional",
+        "cancellations": "Cancelações",
+        "cancellationsDesc": "Taxa de cancelamento e não-shows",
+        "cabinetUtilization": "Ocupação de consultórios",
+        "cabinetUtilizationDesc": "Utilização de cada consultório"
+      },
+      "labels": {
+        "totalAppointments": "Total consultas",
+        "completionRate": "Taxa de Completação",
+        "completed": "completadas",
+        "cancellationRate": "Taxa de cancelamento",
+        "cancelled": "canceladas",
+        "noShowRate": "Taxa de não-shows",
+        "noShows": "no-shows",
+        "newPatients": "novos pacientes",
+        "firstVisitRate": "Taxa de primeira visita",
+        "ofTotalAppointments": "do total de consultas",
+        "appointmentsInPeriod": "Consultas em período",
+        "excludingCancelled": "sem cancelamentos",
+        "appointments": "consultas",
+        "byDayOfWeek": "Por dia da semana",
+        "statusBreakdown": "Desagregação por Estado",
+        "pending": "Pendente"
+      },
+      "analytics": {
+        "funnel": "Embudo de estados",
+        "funnelDesc": "Distribuição de consultas por estado no período",
+        "waitingTimes": "Tempo de espera",
+        "waitingTimesDesc": "Minutos entre chegada do paciente e entrada ao consultório",
+        "punctuality": "Pontuação do paciente",
+        "punctualityDesc": "Diferença entre hora agendada e chegada real",
+        "durationVariance": "Duração planejada vs real",
+        "durationVarianceDesc": "Comparação entre a duração prevista e o tempo real em consultório",
+        "samples": "Mostras",
+        "average": "Média",
+        "median": "Mediana",
+        "p90": "P90",
+        "avgDelta": "Delta médio",
+        "medianDelta": "Delta Médio",
+        "onTime": "% pontuais",
+        "avgOverrun": "Sobrepasso médio",
+        "overrunCount": "Consultas passadas de tempo",
+        "underCount": "Consultas abaixo do tempo previsto",
+        "completionRate": "Finalização",
+        "noShowRate": "No-show",
+        "cancellationRate": "Cancelação",
+        "punctuality_early": "Temprano (<-5)",
+        "punctuality_on_time": "Puntual (±5)",
+        "punctuality_late_short": "Tarde (5-15)",
+        "punctuality_late_long": "Tarde (>15)"
+      },
+      "tabs": {
+        "overview": "Resumo",
+        "activity": "Atividade",
+        "quality": "Qualidade"
+      },
+      "hero": {
+        "inPeriod": "no período"
+      },
+      "filters": {
+        "cabinet": "Consultório",
+        "professional": "Profissional",
+        "custom": "Intervalo Personalizado",
+        "all": "Todos",
+        "clear": "Remover os Filtros"
+      },
+      "empty": {
+        "title": "Sem dados neste período",
+        "desc": "Teste um intervalo mais amplo ou elimina filtros."
+      }
+    }
+  },
+  "notifications": {
+    "communications": {
+      "language": {
+        "cardTitle": "Idioma de comunicações",
+        "cardDescription": "Idioma usado na visualização pública do orçamento, e-mails e SMS ao paciente.",
+        "title": "Idioma de comunicações com o paciente",
+        "label": "Idioma",
+        "help": "Aplica-se à visualização pública do orçamento e aos modelos automáticos de e-mail/SMS. A interface interna da equipe usa o idioma de cada conta.",
+        "save": "Salvar",
+        "saved": "Idioma salvo"
+      }
+    },
+    "title": "Notificações",
+    "description": "Configura as notificações por e-mail da clínica",
+    "pageDescription": "Configura quais notificações são enviadas automaticamente e quais necessitam de envio manual.",
+    "autoVsManual": "Notificações automáticas vs manuais",
+    "autoVsManualDescription": "Define quais notificações são enviadas automaticamente quando ocorre um evento e quais necessitam que o usuário as envie manualmente.",
+    "notificationType": "Tipo de notificação",
+    "enabled": "Ativar",
+    "autoSend": "Envio automático",
+    "options": "Opções",
+    "hoursBefore": "h antes",
+    "testConnection": "Probar Ligação",
+    "testEmailTitle": "Enviar e-mail de teste",
+    "testEmailDescription": "Enviaremos um e-mail de teste para verificar que a configuração funciona corretamente.",
+    "sendTestEmail": "Enviar o Teste",
+    "test_email_sent": "Email de teste enviado corretamente",
+    "settings_saved": "Configuração Salva",
+    "emailProvider": "Fornecedor de e-mail",
+    "providerConfigured": "Fornecedor de e-mail configurado",
+    "providerNote": "A configuração do servidor de e-mail é feita nas variáveis de ambiente do servidor.",
+    "infoTitle": "Informação",
+    "infoAutoSend": "Envio automático: A notificação é enviada quando ocorre o evento (por exemplo, ao criar uma consulta).",
+    "infoManualSend": "Envio manual: Irá aparecer um botão para enviar a notificação quando quiser.",
+    "infoDisabled": "Desativada: A notificação não será enviada nem irá aparecer a opção de envio.",
+    "types": {
+      "appointment_confirmation": "Confirmação de consulta",
+      "appointment_confirmation_desc": "E-mail de confirmação quando estiver agendada uma consulta",
+      "appointment_cancelled": "Cancelação de consulta",
+      "appointment_cancelled_desc": "E-mail de aviso quando uma consulta for cancelada",
+      "appointment_reminder": "Lembrete de consulta",
+      "appointment_reminder_desc": "Email de lembrete antes da consulta",
+      "budget_sent": "Envio do orçamento",
+      "budget_sent_desc": "Email com o detalhe do orçamento",
+      "budget_accepted": "Orçamento aceito",
+      "budget_accepted_desc": "Email de confirmação quando um orçamento é aceito",
+      "welcome": "Boas-vindas",
+      "welcome_desc": "Email de boas-vindas para novos pacientes"
+    },
+    "sendConfirmation": "Enviar a confirmação",
+    "sendReminder": "Enviar a Recordação",
+    "sendCancellation": "Enviar o cancelamento",
+    "sendBudget": "Enviar por e-mail",
+    "sendAcceptance": "Enviar a confirmação",
+    "sendWelcome": "Enviar as boas-vindas",
+    "sendEmail": "Enviar e-mail",
+    "errors": {
+      "fetch_failed": "Erro ao carregar a configuração",
+      "save_failed": "Erro ao salvar a configuração",
+      "test_failed": "Erro ao enviar e-mail de teste",
+      "send_failed": "Erro ao enviar a notificação"
+    },
+    "smtp": {
+      "title": "Configuração do Servidor de E-mail",
+      "description": "Configura o servidor de SMTP para enviar e-mail da sua clínica. Cada clínica pode ter a sua própria configuração.",
+      "configure": "Configurar",
+      "provider": "Fornecedor",
+      "host": "Servidor",
+      "port": "Porto",
+      "username": "Usuário",
+      "password": "Senha",
+      "passwordHint": "Deixe em branco para manter a senha atual",
+      "useTls": "Usar o TLS",
+      "useSsl": "Usar o SSL",
+      "fromEmail": "Email remetente",
+      "fromName": "Nome do remetente",
+      "security": "Segurança",
+      "testConnection": "Probar Ligação",
+      "testConnectionTitle": "Probar a configuração antes de salvar",
+      "testEmailPlaceholder": "Email para teste",
+      "test_success": "Ligação de SMTP com sucesso. E-mail de teste enviado.",
+      "test_failed": "Erro de Ligação de SMTP",
+      "settings_saved": "Configuração do SMTP Salva",
+      "consoleNote": "Em modo de consola, os e-mails são mostrados na consola do servidor em vez de serem enviados. Útil para desenvolvimento.",
+      "disabledNote": "Com o e-mail desativado, não serão enviadas notificações por e-mail a partir desta clínica.",
+      "status": {
+        "not_configured": "Não configurado",
+        "verified": "Verificado e funcionando",
+        "not_verified": "Configurar mas não verificado",
+        "disabled": "Email deshabilitado",
+        "console": "Modo consola (desenvolvimento)"
+      },
+      "errors": {
+        "fetch_failed": "Erro ao carregar a configuração do SMTP",
+        "save_failed": "Erro ao salvar a configuração do SMTP",
+        "test_failed": "Erro ao testar a ligação de SMTP"
+      }
+    }
+  },
+  "invoiceSeries": {
+    "title": "Séries de Faturamento",
+    "description": "Configura os prefixos e numeração de faturas",
+    "regularInvoices": "Faturas",
+    "creditNotes": "Fatura Retificativa",
+    "new": "Nova série",
+    "newTitle": "Nova série de {type}",
+    "editTitle": "Editar a série",
+    "prefix": "Prefixo",
+    "prefixHint": "Ej: FAC, RECT. É adicionado o ano automaticamente.",
+    "descriptionLabel": "Descrição",
+    "descriptionPlaceholder": "Descrição opcional da série...",
+    "nextNumber": "Seguinte número",
+    "preview": "Pré-visualização",
+    "resetYearly": "Reinício anual",
+    "resetYearlyLabel": "Reiniciar a numeração todos os anos",
+    "setAsDefault": "Definir como por omissão",
+    "activeLabel": "Série ative",
+    "showInactive": "Mostrar as Inativas",
+    "noItems": "Não existem séries configuradas",
+    "resetCounter": "Reiniciar o contador",
+    "currentNumber": "Número atual",
+    "seriesPrefix": "Prefixo da série",
+    "newNumber": "Novo número",
+    "newNumberHint": "O número deve ser maior que o mais alto existente nesta série.",
+    "resetWarningTitle": "Atenção",
+    "resetWarning": "Esta ação será registrada no histórico de auditoria e não pode ser eliminada.",
+    "confirmReset": "Reiniciar o contador",
+    "created": "Série criada corretamente",
+    "saved": "Série atualizada corretamente",
+    "resetSuccess": "Contador Reiniciado corretamente"
+  },
+  "documents": {
+    "title": "Documentos",
+    "add": "Adicionar",
+    "edit": "Editar o Documento",
+    "upload": "Subir o Documento",
+    "uploading": "A subir...",
+    "empty": "Não existem documentos",
+    "uploadFirst": "Subir o primeiro documento",
+    "types": {
+      "consent": "Consentimento",
+      "id_scan": "Documento de Identidade",
+      "insurance": "Seguro",
+      "report": "Relatório",
+      "referral": "Derivação",
+      "other": "Outro"
+    },
+    "fields": {
+      "type": "Tipo",
+      "title": "Título",
+      "titlePlaceholder": "Título do Documento",
+      "description": "Descrição",
+      "descriptionPlaceholder": "Notas opcionais"
+    },
+    "dropzone": {
+      "hint": "Arraste um arquivo aqui ou clique para selecionar"
+    },
+    "filter": {
+      "allTypes": "Todos os tipos"
+    },
+    "deleteConfirm": {
+      "title": "Remover o Documento",
+      "message": "Tem certeza de que deseja excluir este documento? Esta ação não pode ser desfeita."
+    },
+    "fetchError": "Erro ao carregar os documentos",
+    "uploadSuccess": "O documento foi carregado com sucesso",
+    "uploadError": "Erro ao Subir o Documento",
+    "downloadError": "Erro ao transferir o documento",
+    "deleteSuccess": "Documento Remoto",
+    "deleteError": "Erro ao remover o documento",
+    "updateSuccess": "Documento atualizado",
+    "updateError": "Erro ao Atualizar o Documento",
+    "viewer": {
+      "loading": "A carregar o documento...",
+      "error": "Não foi possível carregar o documento",
+      "downloadInstead": "Baixar em seu lugar",
+      "unsupported": "Pré-visualização não disponível para este tipo de arquivo",
+      "zoomOut": "Alejar",
+      "zoomIn": "Acercar",
+      "resetZoom": "Reporir a 100%",
+      "zoomHint": "Ctrl + roda do rato para zoom"
+    },
+    "typeDesc": {
+      "consent": "Documento assinado",
+      "id_scan": "DNI / passaporte",
+      "insurance": "Póliza ou cartão",
+      "report": "Relatório clínico",
+      "referral": "Carta de remissão",
+      "other": "Sem classificação"
+    },
+    "errors": {
+      "mime": "Tipo não permitido. Apenas PDF, JPG ou PNG.",
+      "size": "O arquivo supera 10 MB."
+    },
+    "pdfPreviewHint": "Pré-visualização após a subida",
+    "uploadHelp": "Classifique o arquivo para aparecer na sua categoria."
+  },
+  "photoGallery": {
+    "title": "Galeria do paciente",
+    "add": "Adicionar uma Imagem",
+    "empty": "Não há fotos ainda",
+    "uploadFirst": "Envie a primeira",
+    "showingOf": "Mostrar o {count} de {total}",
+    "upload": "Subir a Imagem",
+    "uploadHelp": "Classificar para que apareça na categoria correta",
+    "dropHere": "Arraste uma foto ou clique",
+    "category": "Tipo",
+    "subtype": "Visualização",
+    "titlePlaceholder": "Frontal intraoral — 02/05",
+    "capturedAt": "Data",
+    "exifHint": "Automático via EXIF",
+    "cat": {
+      "all": "Todas",
+      "intraoral": "Intraoral",
+      "extraoral": "Extraoral",
+      "xray": "Radiografia",
+      "clinical": "Antes/Depois",
+      "other": "Outra"
+    },
+    "catDesc": {
+      "intraoral": "Dentro da boca",
+      "extraoral": "Cara e perfil",
+      "xray": "Imagem radiológica",
+      "clinical": "Comparação do tratamento",
+      "other": "Sem classificação"
+    },
+    "sub": {
+      "frontal": "Frontal",
+      "lateral_left": "Lateral izda",
+      "lateral_right": "Lateral dcha",
+      "occlusal_upper": "Oclusal sup",
+      "occlusal_lower": "Oclusal inf",
+      "palatal": "Palatal",
+      "lingual": "Lingual",
+      "smile": "Sonrisa",
+      "rest": "Reposo",
+      "frontal_face": "Frontal",
+      "profile_left": "Perfil izdo",
+      "profile_right": "Perfil dcho",
+      "three_quarter_left": "3/4 izdo",
+      "three_quarter_right": "3/4 dcho",
+      "panoramic": "Panorámica",
+      "periapical": "Periapical",
+      "bitewing": "Aleta",
+      "ceph_lat": "Cefalo lateral",
+      "ceph_pa": "Cefalo PA",
+      "cbct": "CBCT",
+      "occlusal_xray": "Oclusal Rx",
+      "before": "Antes",
+      "after": "Depois",
+      "progress": "Progresso",
+      "reference": "Referência",
+      "portrait": "Retrato",
+      "document_scan": "Documento",
+      "model_photo": "Modelo"
+    },
+    "compare": {
+      "before": "Antes",
+      "after": "Depois"
+    },
+    "pair": {
+      "pickHint": "Escolha a foto a corresponder:",
+      "noCandidates": "Sem fotos disponíveis. Envie outra primeiro.",
+      "paired": "Emparelhado",
+      "exitCompare": "Sair da comparativa",
+      "compare": "Comparar",
+      "unpair": "Remover",
+      "pair": "Emparelhar antes/após"
+    }
+  },
+  "help": {
+    "label": "Ajuda",
+    "openHelp": "Abrir a Ajuda",
+    "drawerTitle": "Ajuda desta página",
+    "unavailable": "Ainda não há ajuda contextual para esta página.",
+    "openFullManual": "Abrir o Manual Completo"
+  },
+  "charts": {
+    "trend": {
+      "ariaLabel": "Tendência em {count} pontos"
+    },
+    "donut": {
+      "ariaLabel": "Gráfico circular, {count} segmentos"
+    }
+  }
+}

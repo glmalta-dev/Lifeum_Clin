@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}Orçamento aceito - {{ clinic_name }}{% endblock %}
+
+{% block content %}
+<h2>Olá {{ patient_name }},</h2>
+
+<p>Registramos a aceitação do seu orçamento. Obrigado por confiar em nós.</p>
+
+<div class="info-box">
+    <div class="info-row">
+        <div style="flex: 1;">
+            <div class="label">N° Orçamento</div>
+            <div class="value">{{ budget_number }}</div>
+        </div>
+        <div style="flex: 1;">
+            <div class="label">Data aceitação</div>
+            <div class="value">{{ accepted_date }}</div>
+        </div>
+    </div>
+    <div class="info-row">
+        <div>
+            <div class="label">Total do tratamento</div>
+            <div class="value" style="font-size: 20px; color: #3b82f6;">{{ total }} €</div>
+        </div>
+    </div>
+</div>
+
+<div class="alert alert-success">
+    <strong>Próximo passo!</strong> Vamos entrar em contato com você para programar as consultas necessárias para seu tratamento.
+</div>
+
+{% if notes %}
+<p><strong>Notas:</strong> {{ notes }}</p>
+{% endif %}
+
+<p>Se tiver alguma dúvida ou quiser agendar a primeira consulta, entre em contato conosco.</p>
+
+{% if clinic_phone %}
+<div class="button-container">
+    <a href="tel:{{ clinic_phone }}" class="button">Agendar consulta</a>
+</div>
+{% endif %}
+
+<p>Obrigado por nos escolher!</p>
+{% endblock %}

@@ -1,0 +1,19 @@
+Olá {{ admin_name }}, a AEAT rejeitou o registro Verifactu da fatura {{ invoice_number }} da clínica "{{ clinic_name }}". Enquanto o problema não for resolvido, não será possível emitir novas faturas, pois a cadeia de hashes ficaria comprometida.
+Fatura: {{ invoice_number }}
+Código AEAT: {{ codigo_error or '—' }}
+Motivo: {{ friendly_message }}
+
+Passos:
+{% if suggested_cta == 'edit_clinic' -%}
+1. Acesse Configurações → Clínica e revise o CIF/NIF. 2. Volte a Configurações → Verifactu → Fila e clique em "Regenerar e reenviar".
+{% elif suggested_cta == 'edit_billing_party' -%}
+1. Abra a fatura {{ invoice_number }} e clique em "Editar dados do cliente" no aviso. 2. Depois de salvar, o registro será reenviado automaticamente.
+{% elif suggested_cta == 'edit_lines' -%}
+1. Verifique o mapeamento do IVA e os valores da fatura. 2. Crie uma nota retificadora se a fatura já estava paga.
+{% else -%}
+1. Acesse Configurações → Verifactu → Fila para ver os detalhes. 2. Se a causa não estiver clara, entre em contato com o suporte e anexe o código de erro.
+{% endif %}
+
+{% if queue_url -%}
+Fila do Verifactu: {{ queue_url }}
+{%- endif %}

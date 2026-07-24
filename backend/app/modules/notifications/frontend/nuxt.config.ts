@@ -1,0 +1,19 @@
+// Nuxt layer for the `notifications` module.
+//
+// Components live under ./components with no folder-prefix naming
+// (matches host convention so <PatientQuickInfo /> and friends resolve
+// across layers).
+export default defineNuxtConfig({
+  components: [
+    { path: './components', pathPrefix: false }
+  ],
+  i18n: {
+    locales: [
+      { code: 'en', file: 'notifications-en.json' },
+      { code: 'es', file: 'notifications-es.json' },
+      { code: 'fr', file: 'notifications-fr.json' },
+      { code: 'pt-BR', file: 'notifications-pt-BR.json' }
+    ],
+    langDir: 'locales'
+  }
+})

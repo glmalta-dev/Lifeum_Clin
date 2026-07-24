@@ -1,0 +1,12 @@
+Olá {{ admin_name }},
+
+{% if is_expired -%}
+O certificado digital da clínica "{{ clinic_name }}" usado para assinar as remessas para a AEAT (Veri*Factu) JÁ EXPIROU. Enquanto não o renove, os registros ficarão em fila e a AEAT rejeitará qualquer envio.
+{%- else -%}
+O certificado digital da clínica "{{ clinic_name }}" usado para assinar as remessas para a AEAT (Veri*Factu) expira em {{ days_left }} dia(s). Recomendamos renová-lo antes da data-limite para que o faturamento não seja interrompido.
+{%- endif %}
+
+Titular: {{ subject_cn or '—' }}
+Validade: {{ valid_until.strftime('%d/%m/%Y') }}
+
+Passos: 1. Solicite um novo certificado à FNMT. 2. Entre no DentalPin → Configurações → Verifactu → Certificado. 3. Envie o arquivo .pfx e informe sua senha. Se precisar de ajuda, responda a este e-mail.

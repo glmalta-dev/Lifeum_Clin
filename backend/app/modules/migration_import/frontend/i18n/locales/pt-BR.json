@@ -1,0 +1,90 @@
+{
+  "migrationImport": {
+    "settingsCard": {
+      "title": "Migração de dados (dental-bridge)",
+      "description": "Importa um arquivo DPMF gerado por dental-bridge (pacientes, consultas, orçamentos, pagamentos, documentos)."
+    },
+    "page": {
+      "title": "Migração de dados",
+      "subtitle": "Importe para esta clínica as informações extraídas pelo dental-bridge."
+    },
+    "upload": {
+      "dropFile": "Arraste o arquivo .dpm aqui ou clique para o selecionar",
+      "passphrase": "Senha (apenas se o arquivo estiver encriptado)",
+      "passphraseHelp": "Apenas necessário para os arquivos .dpm.enc / .dpm.zst.enc",
+      "submit": "Subir e validar",
+      "uploading": "A subir...",
+      "error": "Erro ao subir"
+    },
+    "validate": {
+      "running": "A verificar o arquivo...",
+      "ok": "Arquivo válido",
+      "failed": "Validação Falhou"
+    },
+    "preview": {
+      "title": "Pré-visualização",
+      "entities": "Entidades",
+      "samples": "Mostras",
+      "warnings": "Avisos",
+      "files": "Arquivos Anexos",
+      "filesTotal": "Total",
+      "filesWithSha": "Com sha256",
+      "filesWithoutSha": "Sin sha256",
+      "verifactuCheckbox": "Importar Dados Jurídicos Verifactu",
+      "verifactuHelp": "Conserva os hashes legais (Verifactu) nas faturas. Só disponível se tiver o módulo Verifactu instalado e o arquivo contém esses dados.",
+      "confirm": "Confirmar e Importar",
+      "warning": "Esta ação não pode ser anulada. Verifique os dados antes de confirmar."
+    },
+    "filters": {
+      "title": "Filtragem de profissionais",
+      "description": "Os profissionais filtrados são importados como inativos. As referências históricas são preservadas, mas eles ficam ocultos na agenda. Você pode reativá-los depois em Configurações → Usuários.",
+      "totalLabel": "Total",
+      "deactivatedLabel": "Inativos na origem",
+      "orphansLabel": "Colunas apenas de agenda",
+      "stale24mLabel": "Sem atividade em 24m",
+      "minActivityLabel": "Atividade mínima (meses)",
+      "minActivityHelp": "Desative automaticamente os profissionais sem atividade clínica mais recente do que este número de meses. Coloque 0 para desactivar a verificação.",
+      "excludeOrphans": "Excluir colunas de agenda sem colaborador real associado",
+      "excludeInactive": "Excluir profissionais marcados como inativos na origem",
+      "excludeNonClinical": "Importar apenas dentistas e higienistas (descartar auxiliares e administração)"
+    },
+    "execute": {
+      "running": "A importar...",
+      "progress": "{processed} de {total} entidades",
+      "ok": "Importação completada",
+      "failed": "A importação falhou"
+    },
+    "proposals": {
+      "title": "Rever os mapeamentos do catálogo",
+      "subtitle": "Associa cada tratamento de Gesdén ao catálogo de DentalPin antes de importar.",
+      "build": "Calcular as propostas",
+      "building": "A calcular...",
+      "summary": "{total} propostas: {link} ligados, {fuzzy} similaridade, {create} novos",
+      "bulkAccept": "Aceitar todos os matches com confiança ≥ 0,9",
+      "accepted": "{n} propostas aceites.",
+      "columnSource": "Tratamento Gesdén",
+      "columnProposed": "Proposta",
+      "columnAction": "Ação",
+      "columnStatus": "Estado",
+      "actionLink": "Ligar a catálogo",
+      "actionFuzzy": "Similitude",
+      "actionCreate": "Criar um Novo",
+      "operatorPending": "Pendente",
+      "operatorAccepted": "Aceitado",
+      "operatorRelinked": "Re-enlaçado",
+      "operatorCreated": "Criar um Novo",
+      "operatorIgnored": "Ignorado",
+      "acceptRow": "OK",
+      "ignoreRow": "Ignorar"
+    },
+    "status": {
+      "uploaded": "Subido",
+      "validating": "Validando",
+      "validated": "Validadeo",
+      "previewing": "Pré-visualização",
+      "executing": "Importar",
+      "completed": "Completação",
+      "failed": "Erro"
+    }
+  }
+}

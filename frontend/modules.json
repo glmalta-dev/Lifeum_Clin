@@ -1,0 +1,92 @@
+{
+  "layers": [
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\patients\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\catalog\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\odontogram\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\agenda\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\budget\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\payments\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\billing\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\copilot\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\media\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\patients_clinical\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\treatment_plan\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\clinical_notes\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\schedules\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\recalls\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\notifications\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\patient_timeline\\frontend",
+    "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\reports\\frontend"
+  ],
+  "modules": [
+    {
+      "name": "patients",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\patients\\frontend"
+    },
+    {
+      "name": "catalog",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\catalog\\frontend"
+    },
+    {
+      "name": "odontogram",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\odontogram\\frontend"
+    },
+    {
+      "name": "agenda",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\agenda\\frontend"
+    },
+    {
+      "name": "budget",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\budget\\frontend"
+    },
+    {
+      "name": "payments",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\payments\\frontend"
+    },
+    {
+      "name": "billing",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\billing\\frontend"
+    },
+    {
+      "name": "copilot",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\copilot\\frontend"
+    },
+    {
+      "name": "media",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\media\\frontend"
+    },
+    {
+      "name": "patients_clinical",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\patients_clinical\\frontend"
+    },
+    {
+      "name": "treatment_plan",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\treatment_plan\\frontend"
+    },
+    {
+      "name": "clinical_notes",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\clinical_notes\\frontend"
+    },
+    {
+      "name": "schedules",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\schedules\\frontend"
+    },
+    {
+      "name": "recalls",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\recalls\\frontend"
+    },
+    {
+      "name": "notifications",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\notifications\\frontend"
+    },
+    {
+      "name": "patient_timeline",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\patient_timeline\\frontend"
+    },
+    {
+      "name": "reports",
+      "path": "D:\\SISTEMAS\\dentalpin-main\\dentalpin-main\\backend\\app\\modules\\reports\\frontend"
+    }
+  ],
+  "version": 1
+}

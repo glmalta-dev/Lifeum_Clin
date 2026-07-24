@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "copilot": "IA"
+  },
+  "copilot": {
+    "title": "IA",
+    "open": "Abrir IA",
+    "empty": "Pergunte-me sobre pacientes, agenda ou pídeme que agende uma consulta.",
+    "placeholder": "Escreva a sua mensagem...",
+    "send": "Enviar",
+    "copy": "Copiar",
+    "new": "Nova Conversa",
+    "thinking": "Pensando...",
+    "you": "Túmulo",
+    "assistant": "IA",
+    "trust": "Seus dados estão protegidos",
+    "phase": {
+      "working": "Trabalhando...",
+      "writing": "Redatar..."
+    },
+    "tabs": {
+      "pending": "Brincos",
+      "chat": "Chat"
+    },
+    "pending": {
+      "empty": "Não há nada pendente. Tudo por dia.",
+      "unknownPatient": "Paciente desconhecido",
+      "group": {
+        "recall": "Lembretes a gerenciar",
+        "budget": "Orçamentos sem resposta"
+      }
+    },
+    "nudge": {
+      "act": "Reverr",
+      "dismiss": "Descartar",
+      "appointmentCancelled": {
+        "text": "Foi cancelada a consulta das {time} — foi libertado um espaço.",
+        "prompt": "Cancelou-se a consulta das {time}. Procura pacientes de rellamada que possam ocupar esse espaço."
+      }
+    },
+    "suggest": {
+      "heading": "Em que te ajudo?",
+      "cat": {
+        "workflows": "Fluxos",
+        "patients": "Pacientes",
+        "agenda": "Agenda",
+        "recalls": "Lembretes",
+        "money": "Cobranças e orçamentos",
+        "reports": "Relatórios"
+      },
+      "dailyBriefing": "Resumo do dia",
+      "prepareVisit": "Preparar uma visita",
+      "fillGap": "Cubrir um espaço",
+      "searchPatient": "Procurar um paciente",
+      "patientSummary": "Resumo de um paciente",
+      "freeSlots": "Ocos livres hoje",
+      "bookAppointment": "Agendar uma consulta",
+      "dueRecalls": "Lembretes pendentes",
+      "pendingBudgets": "Orçamentos sem resposta",
+      "recordPayment": "Registrar uma cobrança",
+      "monthCollections": "Cobranças deste mês",
+      "agendaSummary": "Resumo da agenda",
+      "prompt": {
+        "dailyBriefing": "Mostre o resumo do dia: consultas de hoje, lembretes vencidos e orçamentos sem resposta",
+        "prepareVisit": "Prepare a próxima visita de um paciente",
+        "fillGap": "Ficou um espaço livre na agenda, a quem podemos chamar?",
+        "searchPatient": "Procura um paciente",
+        "patientSummary": "Faça um resumo de um paciente",
+        "freeSlots": "Que espaço livre há hoje?",
+        "bookAppointment": "Quero agendar uma consulta",
+        "dueRecalls": "Quais lembretes vencem este mês?",
+        "pendingBudgets": "Que orçamentos estão enviados e sem resposta?",
+        "recordPayment": "Quero registrar uma cobrança de um paciente",
+        "monthCollections": "Resumo das cobranças deste mês",
+        "agendaSummary": "Dê-me um resumo da agenda de hoje"
+      }
+    },
+    "settings": {
+      "title": "Copilot",
+      "description": "Assistente de IA com resumo diário e automações",
+      "saved": "Configuração Salva",
+      "digest": {
+        "title": "Resumo matinal por e-mail",
+        "description": "Todas as manhãs: consultas do dia, lembretes vencidos e orçamentos sem resposta.",
+        "enabled": "Enviar o resumo diário",
+        "hour": "Hora de envio",
+        "hourHelp": "Ele é interpretado no fuso horário da clínica.",
+        "recipients": "Destinatários",
+        "recipientsHelp": "Cada destinatário recebe seu próprio resumo, limitado ao que sua função pode visualizar.",
+        "recipientsPlaceholder": "Selecione equipe..."
+      },
+      "engine": {
+        "title": "Motor",
+        "provider": "Fornecedor",
+        "model": "Modelo",
+        "redaction": "Anonimização de dados (PHI)",
+        "redactionOn": "Activada",
+        "redactionOff": "Desativada"
+      },
+      "metrics": {
+        "title": "Utilização",
+        "description": "Últimos {days} dias.",
+        "toolCalls": "Chamadas a Ferramentas",
+        "errorRate": "Taxa de erro",
+        "avgLatency": "Latencia média",
+        "conversations": "Conversações",
+        "tokenBudget": "Orçamento mensal de Tokens",
+        "topTools": "Ferramentas mais usadas",
+        "toolNames": {
+          "recalls_list_due_recalls": "Lembretes pendentes",
+          "budget_list_budgets": "Orçamentos pendentes",
+          "patients_list_patients": "Pesquisa de pacientes",
+          "appointments_list_appointments": "Consultas",
+          "invoices_list_invoices": "Faturas"
+        }
+      }
+    },
+    "tool": {
+      "running": "A executar o {name}...",
+      "done": "{name} completado",
+      "failed": "{name} falhou"
+    },
+    "card": {
+      "viewPatient": "Ver a Página",
+      "noResults": "Sem resultados",
+      "notFound": "Não encontrado",
+      "more": "+{n} mais",
+      "freeSlots": "Ocos livres",
+      "appointments": "Consultas",
+      "patients": "Pacientes"
+    },
+    "patientStatus": {
+      "active": "ativo",
+      "archived": "Arquivado"
+    },
+    "apptStatus": {
+      "scheduled": "Programada",
+      "confirmed": "Confirmada",
+      "checked_in": "Em sala",
+      "in_treatment": "Em tratamento",
+      "completed": "Completação",
+      "cancelled": "Cancelada",
+      "no_show": "Não frequentou"
+    },
+    "confirm": {
+      "title": "Confirmar a Ação",
+      "body": "A IA quer executar o {name}.",
+      "approve": "Confirmar",
+      "reject": "Cancelar",
+      "approved": "Confirmado",
+      "rejected": "Cancelado",
+      "destructiveNote": "Esta ação não pode ser anulada.",
+      "action": {
+        "book_appointment": "A IA quer agendar uma consulta.",
+        "cancel_appointment": "A IA quer cancelar uma consulta.",
+        "create_patient": "A IA quer criar um paciente."
+      },
+      "field": {
+        "patient_id": "Paciente",
+        "professional_id": "Profissional",
+        "appointment_id": "Consulta",
+        "cabinet_id": "Consultório",
+        "cabinet": "Consultório",
+        "start_time": "Data",
+        "end_time": "Fim",
+        "datetime": "Data",
+        "service": "Serviço",
+        "reason": "Motivo",
+        "duration_minutes": "Duração (min)",
+        "first_name": "Nome",
+        "last_name": "Apellidos",
+        "phone": "Telefone",
+        "email": "Email",
+        "date_of_birth": "Data de nascimento",
+        "query": "Pesquisa"
+      }
+    },
+    "budgetExceeded": "O limite de utilização mensal da IA foi atingido.",
+    "error": "Ocorreu um erro.",
+    "page": {
+      "title": "IA",
+      "subtitle": "Seu assistente de clínica, com suas permissões."
+    }
+  }
+}

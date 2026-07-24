@@ -1,0 +1,360 @@
+{
+  "verifactu": {
+    "nav": {
+      "settings": "Verifactu (AEAT)"
+    },
+    "settingsCards": {
+      "title": "Verifactu (AEAT)",
+      "description": "Conformidade de faturamento electrónica para a Espanha. Gera certificado, produtor do SIF, fila de envio e livro fiscal.",
+      "open": "Gerir"
+    },
+    "title": "Verifactu (AEAT)",
+    "subtitle": "Conformidade de faturamento electrónica para a Espanha (RRSIF / Veri*Factu).",
+    "hero": {
+      "loading": {
+        "title": "A carregar...",
+        "description": ""
+      },
+      "setup": {
+        "title": "Configuração pendente",
+        "description": "Completa os seguintes passos antes de ativar a Verifactu."
+      },
+      "inactive": {
+        "title": "Pronto para ativar",
+        "description": "Toda a configuração está completa. Ative a Verifactu para começar a enviar contas para a AEAT."
+      },
+      "active-test": {
+        "title": "Verifactu ativo em testes",
+        "description": "As faturas são enviadas para o Sandbox da AEAT. Útil para validar a integração antes de passar para a produção."
+      },
+      "active-prod": {
+        "title": "Verifactu ativo na produção",
+        "description": "As faturas são enviadas como dados fiscais reais para a AEAT. Qualquer erro é registrado oficialmente."
+      },
+      "activate": "Ativar a Verifactu",
+      "deactivate": "Desactivar Verifactu"
+    },
+    "setup": {
+      "clinicNif": "Configurar o CIF/NIF da clínica",
+      "clinicNifCta": "Dados de clínica",
+      "producer": "Preencher os dados do produtor do SIF",
+      "producerCta": "Produtor",
+      "declaration": "Assinar a declaração responsável pelo produtor",
+      "declarationCta": "Assinar",
+      "certificate": "Subir o certificado digital (FNMT)",
+      "certificateCta": "Subir"
+    },
+    "cards": {
+      "manage": "Gerir",
+      "emisor": {
+        "title": "Dados do emitente",
+        "editHint": "Esses dados vêm da informação da clínica. Para mudá-los, edite-os lá.",
+        "editLink": "Informação clínica"
+      },
+      "producer": {
+        "empty": "O produtor do SIF ainda não foi configurado."
+      },
+      "vatMapping": {
+        "title": "Classificação IVA AEAT",
+        "description": "Associa cada tipo de IVA do catálogo com a sua classificação AEAT (S1, E1, N1...)."
+      },
+      "activity": {
+        "title": "Atividade"
+      }
+    },
+    "modal": {
+      "confirmProdTitle": "Pare a produção?",
+      "confirmProdAction": "Sim, passar para a produção"
+    },
+    "vatMapping": {
+      "title": "Classificação IVA AEAT",
+      "subtitle": "Define como cada tipo de IVA do catálogo se traduz na classificação AEAT em cada registro Verifactu.",
+      "legalIntroTitle": "Como funciona",
+      "legalIntro": "Se você deixar um tipo em 'Auto', verifactu usa uma heurística (rate>0 → S1, rate=0 → N1). Para serviços de saúde odontológica, é normalmente correto fixar 'E1 — Exento art. 20 LIVA'. As clínicas espanholas normalmente precisam de override apenas no tipo 'Exento'.",
+      "empty": "Não há taxas de IVA no catálogo da clínica.",
+      "rate": "Tipo",
+      "defaultBadge": "Por Omissão",
+      "autoOption": "Auto ({code}) — usar heurística",
+      "sourceAuto": "Automática",
+      "sourceOverride": "override fixado",
+      "save": "Salvar",
+      "saved": "Classificação salva.",
+      "saveFailed": "Não foi possível salvar a classificação.",
+      "notesPlaceholder": "Notas (p. ex. 'art. 20.uno.3.o LIVA')"
+    },
+    "environment": {
+      "test": "Testes",
+      "prod": "Produção",
+      "switchToProd": "Mudar para a produção",
+      "switchToTest": "Modificar os testes",
+      "warningProd": "Você vai passar para a produção real. As contas que são emitadas a partir de agora serão enviadas para a AEAT como dados fiscais reais.",
+      "label": "Ambiente"
+    },
+    "errors": {
+      "cannotPromoteToProd": "Seu papel não tem permissão para passar Verifactu para produção. Insta um administrador a fazer a mudança."
+    },
+    "status": {
+      "enabled": "Ativo",
+      "disabled": "Inativo",
+      "noCertificate": "Sem certificado",
+      "certificateExpiringSoon": "Certificado expira em {days} dias",
+      "certificateExpired": "Certificado expirado"
+    },
+    "settings": {
+      "title": "Configuração Verifactu",
+      "enable": "Ativar a Verifactu",
+      "enableHint": "Quando estiver ativo, cada fatura emitida será automaticamente enviada à AEAT.",
+      "nifEmisor": "NIF do emitente",
+      "nifEmisorHint": "O NIF da clínica que emite as faturas deve corresponder ao certificado.",
+      "nombreRazon": "Razão social do emitente",
+      "save": "Salvar a Configuração",
+      "saved": "Configuração Salva"
+    },
+    "certificate": {
+      "title": "Certificado Digital",
+      "description": "Envie o certificado FNMT da clínica (.pfx / .p12). É armazenada cifrada.",
+      "active": "Certificado ativo",
+      "healthy": "Vigente",
+      "subject": "Titular da AIM",
+      "issuer": "Emisor",
+      "nif": "NIF do titular",
+      "validFrom": "Válido de",
+      "validUntil": "Válido até",
+      "uploadFile": "Arquivo do certificado",
+      "uploadHint": "Aceita formatos .pfx e .p12.",
+      "password": "Senha do certificado",
+      "passwordHint": "A senha com a qual o arquivo é protegido. Não é guardada de forma clara.",
+      "passwordPlaceholder": "•••••••",
+      "togglePassword": "Mostrar/ Esconder a senha",
+      "uploadButton": "Subir o Certificado",
+      "uploadTitle": "Subir o Certificado",
+      "replaceTitle": "Substituir o certificado",
+      "uploadSubmit": "Subir o Certificado",
+      "replaceSubmit": "Substituir o certificado",
+      "uploaded": "Certificado subido e ativo",
+      "uploadFailed": "Não foi possível carregar o certificado",
+      "invalidFormat": "Formato inválido. Envie um arquivo .pfx ou .p12.",
+      "history": "Histórico de Certificados",
+      "historyEmpty": "Ainda não foi publicado nenhum certificado.",
+      "noActive": "Não existe um certificado ativo",
+      "noActiveHint": "Envie o seu certificado FNMT (.pfx / .p12) para ativar a Verifactu e assinar as remessas para a AEAT.",
+      "dropzoneTitle": "Arraste o seu certificado aqui",
+      "dropzoneSubtitle": "ou clique para selecionar um arquivo",
+      "dropzoneFormats": "Formato .pfx ou .p12",
+      "removeFile": "Remover o Arquivo",
+      "encryptionNote": "O arquivo e a senha são gravadas por encriptação com a chave do servidor. Nunca são visíveis em claro.",
+      "helpTitle": "De onde tirar o certificado?",
+      "helpBody": "Para assinar as remessas para a AEAT, você precisa de um certificado digital da clínica emitido pela FNMT. Existem três modalidades válidas:",
+      "helpItem1": "Certificado de representante de Pessoa Jurídica — para sociedades (S.L., S.A.).",
+      "helpItem2": "Certificado de Pessoa Física — para autônomos cujo NIF coincide com o emitente.",
+      "helpItem3": "Selo de Empresa — alternativa para entidades.",
+      "fnmtLink": "Pedir certificado na sede FNMT"
+    },
+    "queue": {
+      "title": "Fila de envio",
+      "tabs": {
+        "pending": "Brincos",
+        "rejected": "Rejeitos",
+        "transient": "Erros temporários"
+      },
+      "empty": "Não há registros neste estado.",
+      "retry": "Tentar novamente",
+      "regenerateAndRetry": "Regenerar e Reenviar",
+      "regenerateTooltip": "Recalcula o registro com os dados atuais (NIF, itens etc.) e o envia como correção.",
+      "retryAll": "Regenerar Todos",
+      "retryAllConfirm": "Você vai regenerar e reenviar todos os rejeitados da clínica. Deseja continuar?",
+      "retryAllResult": "Regenerados {n} registros ({failed} falharam).",
+      "viewInvoice": "Ver fatura",
+      "viewHistory": "História AEAT",
+      "errorCode": "Código",
+      "transportError": "Erro de transporte",
+      "aeatFault": "Resposta de falha do AEAT",
+      "rawError": "Mensagem original da AEAT",
+      "submissionAttempt": "Intento {n}",
+      "processNow": "Procesar agora",
+      "processed": "{n} Registros",
+      "regeneratedToast": "Registro regenerado e reenviado.",
+      "blockingBanner": {
+        "title": "Há {n} registro(s) Verifactu rejeitado(s)",
+        "description": "Você não pode emitir novas faturas até resolver os registros rejeitados. Isso evita quebrar a cadeia de hashes.",
+        "cta": "Ir para a Fila",
+        "adminContact": "Avisa o administrador {email} se não tiver acesso."
+      },
+      "ctas": {
+        "edit_clinic": "Corrigir os meus dados fiscais",
+        "edit_billing_party": "Editar os Dados do Cliente",
+        "edit_lines": "Rever as Linhas da fatura",
+        "edit_producer": "Editar o produtor do SIF",
+        "retry": "Tentar novamente",
+        "contact_support": "Contato Suporte"
+      },
+      "history": {
+        "title": "Histórico de envios para AEAT",
+        "empty": "Não há tentativas prévias arquivadas (este é o primeiro envio).",
+        "attempt": "Intento #{n}",
+        "huella": "Huella",
+        "code": "Código AEAT"
+      }
+    },
+    "billingParty": {
+      "modalTitle": "Editar os Dados do Cliente",
+      "intro": "Estes dados serão enviados para a AEAT como destinatário no próximo reenvio.",
+      "fields": {
+        "name": "Nome / razão social",
+        "taxId": "NIF / CIF",
+        "address": "Endereço"
+      },
+      "save": "Salvar e Reenviar",
+      "saved": "Dados salvos. O Verifactu reenviará o registro automaticamente.",
+      "concurrentEdit": "Outra pessoa alterou a fatura enquanto tal. Recarrega a página e tente novamente.",
+      "saveFailed": "Não foi possível salvar."
+    },
+    "invoiceBanner": {
+      "rejectedTitle": "AEAT rejeitou este registro Verifactu",
+      "rejectedBody": "Corrija o dado indicado; o registro será reenviado automaticamente como correção.",
+      "pdfStaleTitle": "O PDF baixado pode estar desatualizado",
+      "pdfStaleBody": "Depois de corrigir e reenviar, o QR muda. Baixe o PDF novamente se você já o enviou ao paciente.",
+      "downloadAgain": "Obter PDF atualizado"
+    },
+    "nif": {
+      "warningInvalid": "O NIF/CIF não parece ter um formato válido. O AEAT pode rejeitá-lo."
+    },
+    "globalBanner": {
+      "title": "Verifactu: {n} fatura(s) rejeitada(s) por AEAT",
+      "description": "Resolva as rejeições antes de emitir novas faturas para não quebrar a cadeia de hashes.",
+      "cta": "Resolver"
+    },
+    "badge": {
+      "short": "AEAT",
+      "tooltip": {
+        "ok": "Aceitada por AEAT",
+        "warning": "Aceitada com avisos por AEAT",
+        "pending": "Pendente de envio para AEAT",
+        "error": "Rejeitada por AEAT"
+      }
+    },
+    "filter": {
+      "label": "Verifactu",
+      "options": {
+        "ok": "Aceitadas",
+        "warning": "Com avisos",
+        "pending": "Brincos",
+        "error": "Rejeita"
+      },
+      "shortcut": "Apenas problemas",
+      "empty": "Todas as suas faturas Verifactu estão no dia."
+    },
+    "records": {
+      "title": "Livro fiscal",
+      "subtitle": "Histórico imutável de registros enviados à AEAT.",
+      "filterState": "Estado",
+      "filterTipo": "Tipo",
+      "columns": {
+        "createdAt": "Data",
+        "tipoFactura": "Tipo",
+        "serieNumero": "Número",
+        "importe": "Valor",
+        "state": "Estado",
+        "csv": "CSV AEAT"
+      },
+      "viewXml": "Ver XML",
+      "verifyChain": "Verificar o Texto"
+    },
+    "tipoFactura": {
+      "F1": "F1 — Fatura completa",
+      "F2": "F2 — Simplificada",
+      "F3": "F3 — Substituição",
+      "R1": "R1 — Retificativa",
+      "R2": "R2 — Bad debt",
+      "R5": "R5 — Retificativa simplificada"
+    },
+    "recordState": {
+      "pending": "Pendente",
+      "sending": "Enviando",
+      "accepted": "Aceitado",
+      "accepted_with_errors": "Aceitado com erros",
+      "rejected": "Rejeita",
+      "failed_transient": "Reintentando",
+      "failed_validation": "Erro de validação"
+    },
+    "panel": {
+      "verifactuTitle": "Verifactu",
+      "huella": "Huella",
+      "csv": "CSV AEAT",
+      "qr": "Código QR",
+      "viewRecord": "Ver o Registro Completo",
+      "submittedAt": "Enviado",
+      "stillPending": "Pendente de envio para AEAT"
+    },
+    "producer": {
+      "title": "Produtor do SIF",
+      "subtitle": "Identificação legal de quem coloca o software em produção e assina a declaração responsável.",
+      "legalIntroTitle": "Responsabilidade legal",
+      "legalIntro": "RD 1007/2023 art. 13 exige que o produtor do Sistema Informático de Faturamento firme uma declaração responsável. Se o DentalPin for oferecido como SaaS gerenciado, o produtor é a empresa que opera o SaaS. Se uma clínica auto-hospeda o software, ela mesma é produtora (autodesenvolvimento). Se o desenrolar um integrador, é o integrador.",
+      "process": {
+        "title": "O que você tem que fazer?",
+        "s1": "Identifica quem é o produtor do SIF (passo 1) — dados legais que aparecerão na declaração e em cada registro enviado à AEAT.",
+        "s2": "Leia a declaração responsável e fírmala eletronicamente (passo 2). O sistema encerra a data e o usuário que assina como evidência.",
+        "s3": "Baixe o PDF assinado (passo 3) para mantê-lo como evidência e, se você opera um SaaS, distribuí-lo a suas clínicas.",
+        "legalNote": "A assinatura eletrônica registrada no sistema é suficiente como evidência ante uma inspeção AEAT. O PDF é um documento informativo baseado nessa assinatura."
+      },
+      "step1": {
+        "title": "Dados do produtor",
+        "description": "Estes dados identificam legalmente o produtor do SIF e incluem-se na declaração responsável e no bloco SistemaInformatico de cada registro enviado à AEAT.",
+        "lockedTitle": "Dados selados",
+        "lockedDescription": "A declaração já foi assinada com estes dados, pelo que ficam bloqueados. Se precisar de mudá-los, entre em contato com o suporte para anular a assinatura."
+      },
+      "step2": {
+        "title": "Assinar a declaração responsável",
+        "description": "Leia com atenção o texto. Quando estiver em conformidade, assinala a opção e carregue em Assinar electronicamente. A assinatura é colocada no sistema com a data e o usuário."
+      },
+      "step3": {
+        "title": "Obter uma declaração assinada",
+        "description": "Documento imprimível com os dados do produtor e a marca de assinatura eletrônica. Útil para arquivo interno, inspeção AEAT ou distribuição a clínicas que usam o sistema.",
+        "lockedHint": "Disponível uma vez assinada a declaração (passo 2)."
+      },
+      "fields": {
+        "name": "Razão social do produtor",
+        "nameHint": "Nome legal da empresa ou autônomo que atua como produtor do SIF.",
+        "nif": "NIF do produtor",
+        "nifHint": "O NIF do produtor do SIF aparece em cada registro enviado à AEAT.",
+        "idSistema": "ID do Sistema",
+        "idSistemaHint": "Identificador curto (1-2 caracteres) que o produtor atribui ao sistema. Por defeito: DP.",
+        "version": "Versão do Sistema",
+        "versionHint": "Versão do software implantado em produção (p. ex. 0.1.0)."
+      },
+      "declaration": {
+        "heading": "Declaração responsável",
+        "legalRef": "Sistema Informático de Faturamento — Veri*Factu (RD 1007/2023, art. 13)",
+        "preamble": "Nos termos do artigo 13.o do Real Decreto 1007/2023 (RRSIF) e da Ordem HAC/1177/2024:",
+        "identity": "{name}, com o NIF {nif}, na sua condição de produtor do Sistema Informático de Faturamento denominado DentalPin (identificador do sistema {idSistema}, versão {version}), declara responsávelmente que:",
+        "item1": "O sistema satisfaz os requisitos do artigo 29.o.2.j) da Lei 58/2003, General Tributária, e do RRSIF.",
+        "item2": "O sistema garante a integridade, conservação, acessibilidade, legibilidade, rastreabilidade e inalterabilidade dos registros de faturamento.",
+        "item3": "O sistema implementa o envio contínuo dos registros à AEAT em modalidade Veri*Factu.",
+        "item4": "O produtor compromete-se a manter o sistema atualizado de acordo com as alterações regulamentares publicadas."
+      },
+      "statusSigned": "Assinatura",
+      "statusUnsigned": "Pendente de assinatura",
+      "readAndAccept": "Li e aceito a declaração responsável como produtor do SIF.",
+      "signButton": "Assinar eletronicamente",
+      "signNote": "Se carregar no botão, a assinatura é registrada com a data e o seu usuário. A ação não pode ser removida da interface.",
+      "signedToast": "Declaração assinada e registrada.",
+      "sealedNote": "Os dados do produtor são selados como evidência para uma possível inspecção AEAT.",
+      "saveDraft": "Salvar os Dados Sem Assinar",
+      "draftSaved": "Dados guardados (dependentes de assinatura).",
+      "downloadPdf": "Baixar PDF assinado",
+      "revokeAction": "Anular assinatura para editar",
+      "revokeTitle": "Anular a assinatura?",
+      "revokeBody": "Anular a assinatura eletrônica deixa você editar de novo os dados do produtor. Antes de continuar:",
+      "revokeBullet1": "A assinatura actual deixa de ter validade como evidência ante AEAT.",
+      "revokeBullet2": "A Verifactu é automaticamente desativada até que a nova declaração seja firme.",
+      "revokeBullet3": "Os registros já enviados à AEAT não serão afetados; apenas o produtor declarado mudará nos próximos envios.",
+      "revokeConfirm": "Anular e Editar",
+      "revokedToast": "Assinatura anulada. Você já pode editar os dados do produtor.",
+      "signLabel": "Assinar a declaração responsável",
+      "alreadySigned": "Declaração assinada",
+      "signedAt": "Assinada eletronicamente o {at}",
+      "saveFailed": "Não foi possível salvar a informação do produtor."
+    }
+  }
+}

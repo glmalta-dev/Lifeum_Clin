@@ -1,0 +1,38 @@
+{
+  "whatsapp_kapso": {
+    "settings": {
+      "title": "WhatsApp (Kapso)",
+      "description": "Liga o número do WhatsApp da clínica via Kapso para enviar e receber mensagens."
+    },
+    "connection": "Ligação",
+    "verified": "Verificado",
+    "notVerified": "Sem Verificação",
+    "apiKey": "API key de Kapso",
+    "phoneNumberId": "Phone number ID",
+    "businessAccountId": "Business account ID",
+    "businessAccountHelp": "Necessário para sincronizar os modelos aprovados.",
+    "displayPhone": "Número visível",
+    "webhookSecret": "Secret do Webhook",
+    "secretStored": "Salvo. Deixe- o vazio para não mudar.",
+    "webhook": "Webhook",
+    "webhookHelp": "Cole esta URL na configuração de webhooks da Kapso para receber status e respostas.",
+    "copy": "Copiar",
+    "copied": "URL copiada",
+    "templates": "Modelos",
+    "sync": "Sincronizar",
+    "noTemplates": "Não há modelos aprovados. Sincronize para importá-los da Kapso.",
+    "notificationType": "Tipo de notificação",
+    "template": "Modelo",
+    "map": "Associar",
+    "mapped": "Modelo associado",
+    "mapError": "Não foi possível associar o modelo",
+    "test": "Teste de envio",
+    "sendTest": "Enviar o Teste",
+    "testOk": "Mensagem de teste enviada",
+    "testFail": "Não foi possível enviar o teste",
+    "saved": "Configuração Salva",
+    "saveError": "Não foi possível salvar",
+    "synced": "{n} modelos sincronizados",
+    "syncError": "Não foi possível sincronizar"
+  }
+}

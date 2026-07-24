@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "accountingExport": "Exportação contábil"
+  },
+  "accountingExport": {
+    "title": "Exportação contábil",
+    "subtitle": "Baixe as faturas e cobranças do período para enviá-las ao escritório de contabilidade.",
+    "period": "Período",
+    "from": "Desde",
+    "to": "Até",
+    "presets": {
+      "currentMonth": "Mês actual",
+      "previousMonth": "Mês anterior",
+      "currentQuarter": "Trimestre Actual",
+      "previousQuarter": "Trimestre anterior",
+      "yearToDate": "Ano em curso",
+      "custom": "Personalizado"
+    },
+    "actions": {
+      "preview": "Pré-visualização",
+      "download": "Baixar (.zip)"
+    },
+    "counters": {
+      "invoices": "Faturas",
+      "payments": "Cobranças",
+      "base": "Base",
+      "total": "Total"
+    },
+    "cols": {
+      "numero": "Número",
+      "fecha_emision": "Data",
+      "cliente": "Cliente",
+      "nif": "NIF",
+      "base": "Base",
+      "cuota_iva": "IVA",
+      "total": "Total",
+      "estado": "Estado"
+    }
+  }
+}

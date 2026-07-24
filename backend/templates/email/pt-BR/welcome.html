@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Bem-vindo a {{ clinic_name }}{% endblock %}
+
+{% block content %}
+<h2>Bem-vindo {{ patient_name }}!</h2>
+
+<p>Obrigado por se cadastrar na {{ clinic_name }}. É um prazer ajudar você a cuidar da sua saúde odontológica.</p>
+
+<div class="alert alert-success">
+    Sua ficha de paciente foi criada corretamente em nosso sistema.
+</div>
+
+<h3 style="margin-top: 24px; margin-bottom: 12px; font-size: 16px; font-weight: 600;">O que você pode fazer agora?</h3>
+
+<ul style="padding-left: 20px; color: #3f3f46;">
+    <li style="margin-bottom: 8px;">Agendar sua primeira consulta de avaliação</li>
+    <li style="margin-bottom: 8px;">Consultar os nossos serviços e tratamentos</li>
+    <li style="margin-bottom: 8px;">Entrar em contato conosco em caso de dúvida</li>
+</ul>
+
+{% if clinic_phone %}
+<div class="button-container">
+    <a href="tel:{{ clinic_phone }}" class="button">Agendar minha primeira consulta</a>
+</div>
+{% endif %}
+
+<div class="info-box">
+    <div class="label">Nossos horários de atendimento</div>
+    <div class="value">{{ clinic_hours | default('Segunda a sexta: 9:00 - 20:00') }}</div>
+</div>
+
+<p>Entre em contato conosco se tiver alguma dúvida. Estamos aqui para ajudar.</p>
+
+<p>Esperamos por você!</p>
+{% endblock %}

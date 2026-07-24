@@ -1,0 +1,84 @@
+{
+  "periodontogram": {
+    "tab": {
+      "label": "Períodontograma"
+    },
+    "empty": {
+      "title": "Sem explorações periodontal ainda",
+      "description": "Inicia uma nova sessão para registrar profundidade de sondagem, sangramento, placa e outras métricas SEPA.",
+      "cta": "Iniciar a Navegação"
+    },
+    "session": {
+      "draftBadge": "Apagador em curso",
+      "closedBadge": "Sessão Fechada",
+      "recordedAt": "Registrada em {date}",
+      "openDraft": "Abrir uma Nova Sessão",
+      "continueDraft": "Continuar a Rascunho",
+      "cancel": "Cancelar",
+      "closeSession": "Sair",
+      "closeButton": "Sair",
+      "closeTitle": "Sair periodontal",
+      "closeDescription": "Uma vez fechada, a sessão fica imutável e aparece no histórico. Para correcções, você terá que abrir uma nova sessão.",
+      "discardDraft": "Descartar o rascunho",
+      "discardButton": "Descartar",
+      "discardTitle": "Descartar o rascunho",
+      "discardDescription": "Todos os dados informados nesta sessão serão excluídos. Esta ação não pode ser desfeita."
+    },
+    "indices": {
+      "bop": "Sangrado",
+      "pi": "Placa",
+      "calMean": "CAL médio",
+      "deepPockets": "Sacos ≥5mm"
+    },
+    "arch": {
+      "upper": "Superior",
+      "lower": "Inferior",
+      "palatal": "Palatino",
+      "lingual": "Lingual",
+      "vestibular": "Vestibular",
+      "probing": "Sondaje",
+      "margin": "Margen",
+      "bleeding": "Sangrado",
+      "plaque": "Placa",
+      "probingTitle": "{code} sondagem (0–15 mm)",
+      "marginTitle": "{code} margem gingival (-5 a 10 mm)",
+      "plaqueTitle": "{code} placa (clic para alternar)",
+      "bleedingTitle": "{code} hemorragia (clic para alternar)",
+      "implant": "Implante",
+      "implantToggleOn": "Implante (clic para remover)",
+      "implantToggleOff": "Clic para marcar como implante",
+      "mobility": "Mobilidade",
+      "mobilityTitle": "Clic para mudar a mobilidade (0–3)",
+      "prognosis": "Previsão",
+      "prognosisTitle": "Bom / Meio / Dudoso / Sem esperança",
+      "furcaV": "Furca V",
+      "furcaVTitle": "Furca vestibular (0/I/II/III)",
+      "furcaLP": "Furca L/P",
+      "furcaLPTitle": "Furca lingual/palatina (0/I/II/III)",
+      "gingivalWidth": "Largura encia",
+      "siteMarkerAria": "Site {code}, sondagem {depth}"
+    },
+    "loading": "A carregar o períodontograma...",
+    "errors": {
+      "loadFailed": "Não foi possível carregar o períodontograma.",
+      "saveFailed": "Não foi possível salvar a mudança",
+      "checkConnection": "Verifique a sua ligação e tente novamente."
+    },
+    "chart": {
+      "ariaLabel": "Períodontograma — arcadas superior e inferior"
+    },
+    "history": {
+      "viewingSession": "Com sessão do {date} (apenas leitura).",
+      "returnToCurrent": "Voltar ao actual"
+    },
+    "indicesBanner": {
+      "noteLabel": "Nota (opcional)",
+      "observationsPlaceholder": "Observações da exploração..."
+    },
+    "saveState": {
+      "saving": "A salvar...",
+      "dirty": "Alterações pendentes",
+      "saved": "Alterações Gravadas"
+    }
+  }
+}
